@@ -95,8 +95,8 @@ h1 em,h2 em,h3 em{font-style:italic;font-weight:inherit}
 /* ---- sections ---- */
 .section{padding:clamp(56px,8vw,118px) 0}
 .tone{background:#EDEEEB;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.tone .cards,.tone .quotes{background:var(--line-2);border-color:var(--line-2)}
-.tone .card,.tone .quote{background:var(--surface)}
+.tone .cards{background:var(--line-2);border-color:var(--line-2)}
+.tone .card{background:var(--surface)}
 .shead{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin:0 0 clamp(26px,3.5vw,44px);border-bottom:1px solid var(--line);padding-bottom:18px}
 .shead h2{font-size:clamp(28px,3.6vw,46px)}
 .shead .n{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--ink-3)}
