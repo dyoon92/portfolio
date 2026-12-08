@@ -143,7 +143,7 @@ h1 em,h2 em,h3 em{font-style:italic;font-weight:inherit}
 .moment{padding:clamp(64px,11vw,150px) 0}
 .moment p{font-family:var(--disp);font-weight:520;letter-spacing:-.025em;font-size:clamp(32px,5.4vw,68px);line-height:1.04;margin:0;max-width:20ch}
 .moment p em{color:var(--accent);font-style:normal}
-.moment .mk{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin:0 0 24px}
+.moment .mk{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin:0 0 24px;max-width:none}
 
 /* stack */
 .stack{display:grid;grid-template-columns:1fr;gap:clamp(24px,4vw,48px);align-items:center}
