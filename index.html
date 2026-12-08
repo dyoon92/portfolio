@@ -259,20 +259,16 @@
 </div>
 
 <script>
-// reveal
-(function(){
-  var els=[].slice.call(document.querySelectorAll('.reveal'));
-  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  if(reduce||!('IntersectionObserver'in window)){els.forEach(function(e){e.classList.add('in');});return;}
-  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.remove('pre');x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:0.1,rootMargin:'0px 0px -8% 0px'});
-  var vh=innerHeight;
-  els.forEach(function(e){e.classList.add('in');});
-})();
+// per-page init: runs on load and again after a soft navigation
+function initPage(){
+  document.querySelectorAll('.reveal').forEach(function(e){e.classList.remove('pre');e.classList.add('in');});
+  document.querySelectorAll('.ed-tabs .t').forEach(function(t){ if(t.__b)return; t.__b=1; t.addEventListener('click',function(){var ed=t.closest('.editor');ed.querySelectorAll('.t').forEach(function(x){x.classList.toggle('on',x===t);});ed.querySelectorAll('.ed-body').forEach(function(b){b.hidden=b.dataset.pane!==t.dataset.pane;});}); });
+  initWave();
+}
 
-// header + editor tabs
+// header
 var hdr=document.getElementById('hdr');
 addEventListener('scroll',function(){hdr.classList.toggle('stuck',scrollY>8);},{passive:true});
-document.querySelectorAll('.ed-tabs .t').forEach(function(t){t.addEventListener('click',function(){var ed=t.closest('.editor');ed.querySelectorAll('.t').forEach(function(x){x.classList.toggle('on',x===t);});ed.querySelectorAll('.ed-body').forEach(function(b){b.hidden=b.dataset.pane!==t.dataset.pane;});});});
 
 // ---- audio player: real day:on tracks + reactive spectrum ----
 (function(){
@@ -307,9 +303,10 @@ document.querySelectorAll('.ed-tabs .t').forEach(function(t){t.addEventListener(
 })();
 
 // waveform motif into the music chapter: static until a track plays, reactive while it does
-(function(){
+var __waveRaf=0;
+function initWave(){
   var cv=document.getElementById('storywave'); if(!cv) return;
-  var g=cv.getContext('2d'); var dpr=Math.min(window.devicePixelRatio||1,2); var raf=0;
+  var g=cv.getContext('2d'); var dpr=Math.min(window.devicePixelRatio||1,2);
   function size(){ cv.width=Math.max(1,cv.offsetWidth*dpr); cv.height=Math.max(1,cv.offsetHeight*dpr); render(); }
   function bars(amp){
     var W=cv.width,H=cv.height; g.clearRect(0,0,W,H);
@@ -319,17 +316,60 @@ document.querySelectorAll('.ed-tabs .t').forEach(function(t){t.addEventListener(
   }
   function staticAmp(i,n){ var p=i/n; return 0.10+0.30*Math.pow(Math.sin(p*Math.PI),0.8)*(0.55+0.45*Math.sin(p*20+1.2)); }
   function render(){
+    if(!cv.isConnected){ cancelAnimationFrame(__waveRaf); __waveRaf=0; return; }
     var d=window.__wave;
     if(window.__playing && d){ bars(function(i,n){ return 0.05+(d[Math.floor(i/n*d.length)]/255)*0.95; }); }
     else { bars(staticAmp); }
   }
-  function loop(){ raf=window.requestAnimationFrame(loop); render(); }
+  function loop(){ __waveRaf=requestAnimationFrame(loop); render(); }
   window.addEventListener('resize',size);
-  var a=document.getElementById('audio');
-  if(a){ a.addEventListener('play',function(){ if(!raf) loop(); });
-         a.addEventListener('pause',function(){ if(raf){window.cancelAnimationFrame(raf); raf=0;} render(); }); }
-  size();
+  window.__waveOnPlay=function(){ if(!__waveRaf) loop(); };
+  window.__waveOnPause=function(){ if(__waveRaf){cancelAnimationFrame(__waveRaf); __waveRaf=0;} render(); };
+  size(); if(window.__playing) loop();
+}
+(function(){ var a=document.getElementById('audio'); if(!a)return;
+  a.addEventListener('play',function(){ if(window.__waveOnPlay) window.__waveOnPlay(); });
+  a.addEventListener('pause',function(){ if(window.__waveOnPause) window.__waveOnPause(); }); })();
+
+// soft navigation: swap page content in place so the music keeps playing between pages
+(function(){
+  if(!('fetch' in window)||!history.pushState) return;
+  var cache={};
+  function internal(a){
+    if(!a||a.target==='_blank'||a.hasAttribute('download'))return false;
+    var u=new URL(a.href,location.href); if(u.origin!==location.origin)return false;
+    if(!/(\/|\.html)$/.test(u.pathname))return false; return u;
+  }
+  function get(url){ var k=url.pathname; if(cache[k])return Promise.resolve(cache[k]);
+    return fetch(url.pathname).then(function(r){ if(!r.ok)throw 0; return r.text(); }).then(function(t){ cache[k]=t; return t; }); }
+  function swap(html,url,push){
+    var doc=new DOMParser().parseFromString(html,'text/html');
+    var nm=doc.querySelector('main'), nn=doc.querySelector('.nav-links'), nf=doc.querySelector('footer.foot');
+    if(!nm) throw 0;
+    document.querySelector('main').replaceWith(nm);
+    if(nn) document.querySelector('.nav-links').innerHTML=nn.innerHTML;
+    if(nf) document.querySelector('footer.foot').innerHTML=nf.innerHTML;
+    document.title=doc.title;
+    if(push) history.pushState({soft:1},'',url.pathname+url.hash);
+    initPage();
+    var t=url.hash&&document.querySelector(url.hash);
+    if(t) t.scrollIntoView(); else scrollTo(0,0);
+  }
+  document.addEventListener('click',function(e){
+    if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+    var a=e.target.closest('a'); var u=internal(a); if(!u)return;
+    var same=u.pathname===location.pathname;
+    if(same&&u.hash){ return; } // in-page anchor: let the browser handle it
+    e.preventDefault();
+    get(u).then(function(h){ swap(h,u,true); }).catch(function(){ location.href=u.href; });
+  });
+  addEventListener('popstate',function(){ var u=new URL(location.href); get(u).then(function(h){ swap(h,u,false); }).catch(function(){ location.reload(); }); });
+  history.replaceState({soft:1},'',location.href);
+  // warm the cache for the pages linked from here
+  addEventListener('load',function(){ setTimeout(function(){ document.querySelectorAll('a[href$=".html"]').forEach(function(a){ var u=internal(a); if(u&&u.pathname!==location.pathname) get(u).catch(function(){}); }); },1200); });
 })();
+
+initPage();
 </script>
 </body>
 </html>
