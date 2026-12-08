@@ -25,8 +25,8 @@
 <link rel="preload" href="fonts/HankenGrotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/JetBrainsMono.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:"Fraunces";src:url("fonts/Fraunces.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
-@font-face{font-family:"Fraunces";src:url("fonts/Fraunces-Italic.woff2") format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Fraunces";src:url("fonts/Fraunces.woff2") format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url("fonts/Fraunces-Italic.woff2") format("woff2");font-weight:300 700;font-style:italic;font-display:swap}
 @font-face{font-family:"Hanken Grotesk";src:url("fonts/HankenGrotesk.woff2") format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"JetBrains Mono";src:url("fonts/JetBrainsMono.woff2") format("woff2");font-weight:100 800;font-display:swap}
 </style>
@@ -35,11 +35,12 @@
 </head>
 <body>
 
+<a class="skip" href="#main">Skip to content</a>
 <header class="hdr" id="hdr">
   <div class="wrap nav">
     <a class="brand" href="index.html">Dave Yoon</a>
     <div class="nav-right">
-      <nav class="nav-links"><a href="#work">Work</a><a href="#how">Approach</a><a href="about.html">About</a><a href="resume.pdf" target="_blank" rel="noopener">Resume</a><a href="#contact">Contact</a></nav>
+      <nav class="nav-links" aria-label="Primary"><a href="#work">Work</a><a href="#how">Approach</a><a href="about.html">About</a><a href="resume.pdf" target="_blank" rel="noopener">Resume</a><a href="#contact">Contact</a></nav>
       <button class="listen" id="listenTop" aria-label="Listen to day:on">
         <span class="ic"><svg viewBox="0 0 10 10"><path d="M1 0l8 5-8 5z"/></svg></span>
         <span class="bars"><i></i><i></i><i></i><i></i></span>
@@ -49,7 +50,7 @@
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <!-- HERO -->
 <section class="hero">
   <div class="wrap">
@@ -64,7 +65,7 @@
         <p class="status"><span class="dot"></span><span class="mono" style="text-transform:none">Open to AI design leadership roles</span></p>
       </div>
     </div>
-    <div class="herofig reveal"><figure><img src="assets/dave-portrait.jpg" alt="Dave Yoon" width="400" height="600"></figure></div>
+    <div class="herofig reveal"><figure><img fetchpriority="high" sizes="(max-width:640px) 90vw, (max-width:900px) 34vw, 400px" src="assets/dave-portrait-940.webp" srcset="assets/dave-portrait-480.webp 480w, assets/dave-portrait-940.webp 940w" alt="Dave Yoon" width="940" height="1410"></figure></div>
   </div>
 </section>
 
@@ -79,32 +80,32 @@
         <p>Led design and strategy for JPMorgan Chase's internal agent builder. It grew from one engineer's canvas demo into a governed, self-serve platform now used across the firm: more than 2,700 agents across 1,200 use cases, most live in under thirty minutes.</p>
         <a class="arrowlink" href="agent-studio.html">Read the case study <span class="ar">&rarr;</span></a>
       </div>
-      <div class="fig"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>agentstudio.internal / evaluations</span></div><img src="assets/agent-studio.webp" alt="Agent Studio evaluations"></div></div>
+      <div class="fig"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>agentstudio.internal / evaluations</span></div><img loading="lazy" decoding="async" sizes="(max-width:900px) 92vw, 1100px" width="1600" height="1000" src="assets/agent-studio-1600.webp" srcset="assets/agent-studio-480.webp 480w, assets/agent-studio-960.webp 960w, assets/agent-studio-1600.webp 1600w" alt="Agent Studio evaluations"></div></div>
     </article>
     <div class="cards reveal">
       <article class="card ep">
-        <div class="cimg"><img src="assets/someday-cover.jpg" alt="day:on · SOMEDAY EP cover"></div>
+        <div class="cimg"><img loading="lazy" decoding="async" sizes="(max-width:760px) 92vw, (max-width:1120px) 46vw, 300px" width="640" height="640" src="assets/someday-cover-640.webp" srcset="assets/someday-cover-480.webp 480w, assets/someday-cover-640.webp 640w" alt="day:on · SOMEDAY EP cover"></div>
         <p class="tag">day:on · Produced with AI</p><h3>SOMEDAY (EP)</h3>
         <p class="m"><b>Suno → Claude → Logic</b>, solo</p>
         <p>Where the stack meets the stage: an EP produced with the agentic pipeline I designed.</p>
         <a class="clink" href="https://open.spotify.com/album/6nTm9OBeTh0E0wLBJftKO7" target="_blank" rel="noopener">Listen on Spotify &rarr;</a>
       </article>
       <article class="card">
-        <div class="cimg"><img src="assets/wedding-paige.png" alt="Wedding Paige"></div>
+        <div class="cimg"><img loading="lazy" decoding="async" sizes="(max-width:760px) 92vw, (max-width:1120px) 46vw, 300px" width="1600" height="892" src="assets/wedding-paige-1600.webp" srcset="assets/wedding-paige-480.webp 480w, assets/wedding-paige-960.webp 960w, assets/wedding-paige-1600.webp 1600w" alt="Wedding Paige"></div>
         <p class="tag">AI-native startup · Co-founder</p><h3>Wedding Paige</h3>
         <p class="m"><b>3–5 hrs</b> saved per planner, weekly</p>
         <p>Co-founded and designed an AI product from zero, through the pivot from planners to couples.</p>
         <a class="clink" href="wedding-paige.html">Read the case study &rarr;</a>
       </article>
       <article class="card">
-        <div class="cimg"><img src="assets/drift.webp" alt="Drift"></div>
+        <div class="cimg"><img loading="lazy" decoding="async" sizes="(max-width:760px) 92vw, (max-width:1120px) 46vw, 300px" width="1280" height="620" src="assets/drift-1280.webp" srcset="assets/drift-480.webp 480w, assets/drift-960.webp 960w, assets/drift-1280.webp 1280w" alt="Drift"></div>
         <p class="tag">Design-system tooling · Solo</p><h3>Drift</h3>
         <p class="m"><b>~70%</b> of drift caught before merge</p>
         <p>A tool that measures how much of a React UI is built from the design system, in the editor and in CI.</p>
         <a class="clink" href="drift.html">Read the case study &rarr;</a>
       </article>
       <article class="card">
-        <div class="cimg"><img src="assets/autobound.png" alt="Autobound"></div>
+        <div class="cimg"><img loading="lazy" decoding="async" sizes="(max-width:760px) 92vw, (max-width:1120px) 46vw, 300px" width="1600" height="892" src="assets/autobound-1600.webp" srcset="assets/autobound-480.webp 480w, assets/autobound-960.webp 960w, assets/autobound-1600.webp 1600w" alt="Autobound"></div>
         <p class="tag">AI startup · Head of Design</p><h3>Autobound</h3>
         <p class="m"><b>$0 → $150K</b> in new sales</p>
         <p>An engine that turns buyer signals into hyper-personalized outreach.</p>
@@ -186,8 +187,8 @@
     <h2 class="reveal">From the stage to the <em>stack</em>.</h2>
     <p class="intro reveal">Before tech, I sang. I trained as a vocalist at Cube Entertainment, competed on national television in Korea, sang the national anthem for President Obama, and emceed for touring K-pop groups across the US. The instinct never left: read the room, hold the tension, land the moment. I just design and ship it now instead of performing it.</p>
     <div class="photos reveal">
-      <div class="ph wide"><img src="assets/anthem-obama.jpg" alt="Singing the national anthem for President Obama"></div>
-      <div class="ph wide"><img src="assets/on-tour.jpg" alt="On tour with K-pop groups"></div>
+      <div class="ph wide"><img loading="lazy" decoding="async" sizes="(max-width:900px) 92vw, 1100px" width="1600" height="1067" src="assets/anthem-obama-1600.webp" srcset="assets/anthem-obama-480.webp 480w, assets/anthem-obama-960.webp 960w, assets/anthem-obama-1600.webp 1600w" alt="Singing the national anthem for President Obama"></div>
+      <div class="ph wide"><img loading="lazy" decoding="async" sizes="(max-width:900px) 92vw, 1100px" width="1600" height="1018" src="assets/on-tour-1600.webp" srcset="assets/on-tour-480.webp 480w, assets/on-tour-960.webp 960w, assets/on-tour-1600.webp 1600w" alt="On tour with K-pop groups"></div>
     </div>
     <div class="beats reveal">
       <div class="beat"><b>The Great Birth</b><span>Top 13 on national TV in Korea, then signed as a vocalist to Cube Entertainment.</span></div>
@@ -246,7 +247,7 @@
 
 <!-- audio player -->
 <div class="player" id="player" aria-live="polite">
-  <img class="pcover" id="pcover" src="assets/someday-cover.jpg" alt="SOMEDAY cover">
+  <img loading="lazy" decoding="async" sizes="(max-width:900px) 92vw, 1100px" width="640" height="640" class="pcover" id="pcover" src="assets/someday-cover-640.webp" srcset="assets/someday-cover-480.webp 480w, assets/someday-cover-640.webp 640w" alt="SOMEDAY cover">
   <div class="pmeta"><b id="ptitle">Endless Sea</b><span>day:on · SOMEDAY</span></div>
   <div class="pctrls">
     <button id="pprev" class="pico" aria-label="Previous track">&#9198;</button>

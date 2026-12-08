@@ -1,6 +1,6 @@
 :root{
   --paper:#F3F4F2; --surface:#FBFBFA; --surface-2:#E9EAE6;
-  --ink:#16171A; --ink-2:#55564F; --ink-3:#8B8D84;
+  --ink:#16171A; --ink-2:#55564F; --ink-3:#6C6E66;
   --line:#E2E3DD; --line-2:#D2D3CB;
   --accent:#B35A47; --accent-ink:#974433; --accent-soft:#EFD9D1; /* terracotta, drawn from the shirt in the photo */
   --teal:#1E4A48; --night:#14262B; --night-2:#1C333B; /* deep teal, the garage wall and the album's dark */
@@ -8,6 +8,10 @@
   --maxw:1240px; --pad:clamp(20px,5vw,56px);
 }
 *,*::before,*::after{box-sizing:border-box}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:2px}
+.story :focus-visible,.player :focus-visible{outline-color:#E6B46A}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:#fff;padding:10px 14px;font-family:var(--mono);font-size:12px}
+.skip:focus{top:12px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 img,video{max-width:100%;display:block}
@@ -64,7 +68,7 @@ h1 em,h2 em,h3 em{font-style:italic;font-weight:inherit}
 .herofig img{display:block;width:100%;height:auto;box-shadow:0 16px 36px -26px rgba(20,38,43,.42)}
 .herofig figcaption{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-top:12px;display:flex;justify-content:space-between}
 @media(max-width:900px) and (min-width:641px){.hero .wrap{grid-template-columns:minmax(0,1fr) clamp(240px,34vw,320px);gap:clamp(24px,4vw,40px);align-items:center}.herofig{max-width:320px}}
-@media(max-width:640px){.hero .wrap{grid-template-columns:1fr;align-items:start}.herofig{max-width:300px;justify-self:start;margin-top:6px}.herofig img{box-shadow:0 10px 24px -16px rgba(20,38,43,.4)}}
+@media(max-width:640px){.hero .wrap{grid-template-columns:1fr;align-items:start}.herofig{max-width:none;justify-self:stretch;margin-top:6px}.herofig img{box-shadow:0 10px 24px -16px rgba(20,38,43,.4)}}
 .hero::before{content:"";position:absolute;z-index:-1;top:-8%;right:2%;width:52vw;height:52vw;max-width:680px;max-height:680px;background:radial-gradient(circle,rgba(179,90,71,.22),rgba(30,74,72,.08) 46%,transparent 68%);pointer-events:none}
 @media(prefers-reduced-motion:no-preference){.hero::before{animation:glow 9s ease-in-out infinite}}
 @keyframes glow{0%,100%{opacity:.85;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
