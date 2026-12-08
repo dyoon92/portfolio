@@ -150,14 +150,17 @@
     <div class="shead reveal"><h2>How I build</h2></div>
     <div class="howgrid">
       <div class="reveal">
-        <p class="lede" style="max-width:44ch;margin:0">I work spec-first. Every feature starts as a written spec in EARS notation, through high- and low-level design, tests, and an implementation plan, versioned in the repo so product and engineering build from one source.</p>
+        <p class="lede" style="max-width:44ch;margin:0">I work spec-first, using <a class="tlink" href="https://github.com/jszmajda/lid" target="_blank" rel="noopener">Linked-Intent Development</a>. Every feature starts as a written spec in EARS notation, through high- and low-level design, tests, and an implementation plan, versioned in the repo. People and coding agents build from the same source, and CI fails a pull request that drifts from the spec.</p>
         <ul class="howsteps">
           <li><b>EARS</b><span>Requirements as plain, testable statements</span></li>
           <li><b>HLD / LLD</b><span>Architecture, then the detailed design</span></li>
           <li><b>Tests</b><span>Acceptance criteria before the build</span></li>
           <li><b>Ship</b><span>The UI follows the spec, in real code</span></li>
         </ul>
+
+
       </div>
+      <div class="howright reveal">
       <div class="editor reveal">
         <div class="ed-tabs"><button class="t on" data-pane="spec">agent-studio.spec.md</button><button class="t" data-pane="tsx">dashboard.tsx</button></div>
         <div class="ed-body" data-pane="spec"><span class="ln">1</span><span class="c"># Onboarding: requirement</span>
@@ -175,7 +178,16 @@
 <span class="ln">4</span>  <span class="k">return</span> &lt;<span class="s">Panel</span> steps={ws.nextSteps} /&gt;
 <span class="ln">5</span>}</div>
       </div>
+        <p class="howsub">Where the agents come in</p>
+        <ul class="howsteps loop">
+          <li><b>Intent</b><span>I write the HLD, LLD and EARS specs with Claude Code, and the repo carries them in AGENTS.md, CLAUDE.md and project skills</span></li>
+          <li><b>Build</b><span>Agents implement against the spec; I design the interface and review every diff against it in the editor</span></li>
+          <li><b>Gate</b><span>Unit, Playwright and axe runs, an eval harness for the agent, and a CI check that blocks spec drift</span></li>
+          <li><b>Ship</b><span>Containers to ECS through Terraform, the web app to Vercel, specs updated first when the plan changes</span></li>
+        </ul>
+      </div>
     </div>
+        <p class="toolstrip"><span>Most days</span>Claude Code · Figma · Next.js, React, TypeScript · Python, FastAPI · LangGraph, LangChain · Postgres, Prisma · AWS ECS, SQS, Terraform · Playwright</p>
   </div>
 </section>
 

@@ -167,6 +167,14 @@ h1 em,h2 em,h3 em{font-style:italic;font-weight:inherit}
 .howsteps li{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
 .howsteps b{font-family:var(--mono);font-size:12px;letter-spacing:.03em;text-transform:uppercase;color:var(--ink)}
 .howsteps span{color:var(--ink-2)}
+.howsub{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin:34px 0 0}
+.howsteps.loop{margin-top:12px}
+.howsteps.loop span{font-size:15.5px}
+.toolstrip{font-family:var(--mono);font-size:12px;line-height:1.8;color:var(--ink-2);margin:clamp(28px,4vw,48px) 0 0;padding-top:18px;border-top:1px solid var(--line)}
+.howright .howsub{margin-top:28px}
+.toolstrip span{display:block;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-size:11px;margin-bottom:6px}
+.tlink{color:#2F6F67;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(47,111,103,.4)}
+.tlink:hover{text-decoration-color:currentColor}
 .editor{border:1px solid var(--line-2);overflow:hidden;background:#17140F}
 .ed-tabs{display:flex;gap:3px;padding:9px 11px;background:#1E1A14;border-bottom:1px solid #2A251D}
 .ed-tabs .t{font-family:var(--mono);font-size:11.5px;color:#8A8274;background:transparent;border:0;padding:6px 11px;cursor:pointer}
