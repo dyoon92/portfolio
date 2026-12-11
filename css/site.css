@@ -35,6 +35,7 @@ h1 em,h2 em,h3 em{font-style:italic;font-weight:inherit}
 .hdr.stuck{border-color:var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
 .brand{font-family:var(--disp);font-weight:560;font-size:21px;letter-spacing:-.02em;display:inline-flex;align-items:center;gap:8px}
+.bmark{display:block;height:21px;width:auto}
 .brand .note{color:var(--accent-ink);font-size:15px}
 .nav-right{display:flex;align-items:center;gap:26px}
 .nav-links{display:flex;gap:24px;font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase}
