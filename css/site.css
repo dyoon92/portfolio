@@ -35,7 +35,7 @@ h1 em,h2 em,h3 em{font-style:italic;font-weight:inherit}
 .hdr.stuck{border-color:var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
 .brand{font-family:var(--disp);font-weight:560;font-size:21px;letter-spacing:-.02em;display:inline-flex;align-items:center;gap:8px}
-.bmark{display:block;height:21px;width:auto}
+.bmark{display:block;height:26px;width:auto}
 .brand .note{color:var(--accent-ink);font-size:15px}
 .nav-right{display:flex;align-items:center;gap:26px}
 .nav-links{display:flex;gap:24px;font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase}
@@ -333,3 +333,13 @@ html.fp .hero .herotext>*,html.fp .hero .herofig{animation-play-state:paused}
 .beforecopy a{color:#2F6F67;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(47,111,103,.4)}
 .beforecopy a:hover{text-decoration-color:currentColor}
 .beforecopy .mono a{text-decoration:none;color:var(--ink)}
+
+/* case study: built with */
+.csstack{padding:0 0 clamp(36px,5vw,64px)}
+.csstack .stacklabel{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin:0 0 18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.sgrid{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:700px){.sgrid{grid-template-columns:repeat(2,1fr);column-gap:clamp(28px,4vw,56px)}}
+.sgroup{display:grid;grid-template-columns:116px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.sgroup .sk{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink);margin:0;padding-top:2px}
+.sgroup .sv{margin:0;color:var(--ink-2);font-size:15.5px;line-height:1.5}
+@media(max-width:520px){.sgroup{grid-template-columns:1fr;gap:4px}}
