@@ -207,13 +207,13 @@
     <div class="repogrid">
       <div class="reveal">
         <p class="lede" style="max-width:46ch;margin:0 0 18px">Most design leaders inherit a codebase and start drawing. I spend the first week reading it, because on an agentic team the repo decides how fast design is allowed to move.</p>
-        <p style="max-width:46ch;margin:0;color:var(--ink-2)">If the intent is not written down, the gates do not hold and the pattern library is not reachable, AI does not make the team faster. It makes the mess faster. The answers below tell me where the speed is actually being lost and what to build first, so design and engineering move at the same pace instead of negotiating one handoff at a time.</p>
+        <p style="max-width:46ch;margin:0;color:var(--ink-2)">If the intent is not written down, the gates do not hold and the pattern library is not reachable, AI does not make the team faster. It makes the mess faster. The answers below tell me where the speed is being lost and what to build first, so design and engineering move at the same pace.</p>
       </div>
       <ul class="audit reveal">
         <li><b>Intent</b><span>Is there an AGENTS.md or CLAUDE.md, and does it tell an agent anything true? Do specs drive high- and low-level design, or does intent live in tickets?</span></li>
-        <li><b>Contract</b><span>Requirements in EARS, or prose nobody can test? A testing strategy, or tests written after the fact to go green?</span></li>
+        <li><b>Contract</b><span>Are requirements written so they can actually fail, in EARS or something like it? And did the tests come from them, or get written afterward to go green?</span></li>
         <li><b>Gates</b><span>What do the CI checks actually block, and what can reach production without a human looking at it?</span></li>
-        <li><b>Shape</b><span>How many environments, and do they have parity? Is the API layer a BFF, or does the front end reach for everything?</span></li>
+        <li><b>Shape</b><span>How many environments, and do they have parity? Is there an aggregation layer with an owned contract, a BFF or otherwise, or does the front end talk to every service directly?</span></li>
         <li><b>System</b><span>Is there a Storybook or pattern library worth building from, and anything that audits pushed front-end code back against it?</span></li>
       </ul>
     </div>
