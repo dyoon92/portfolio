@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monument · Dave Yoon</title>
+<meta name="description" content="Monument: a prototyping sandbox with rails. Mock-data environment, five guardrail skills and a Storybook-only component policy that took design-to-production from sprints to weeks.">
+<link rel="canonical" href="https://daveyoon.co/monument.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="icon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="shortcut icon" href="favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dave Yoon">
+<meta property="og:title" content="Monument · Dave Yoon">
+<meta property="og:description" content="Monument: a prototyping sandbox with rails. Mock-data environment, five guardrail skills and a Storybook-only component policy that took design-to-production from sprints to weeks.">
+<meta property="og:image" content="https://daveyoon.co/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://daveyoon.co/monument.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Monument · Dave Yoon">
+<meta name="twitter:description" content="Monument: a prototyping sandbox with rails. Mock-data environment, five guardrail skills and a Storybook-only component policy that took design-to-production from sprints to weeks.">
+<meta name="twitter:image" content="https://daveyoon.co/og.png">
+<meta name="theme-color" content="#F3F4F2">
+<link rel="preload" href="fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/HankenGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/JetBrainsMono.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Fraunces";src:url("fonts/Fraunces.woff2") format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url("fonts/Fraunces-Italic.woff2") format("woff2");font-weight:300 700;font-style:italic;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("fonts/HankenGrotesk.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url("fonts/JetBrainsMono.woff2") format("woff2");font-weight:100 800;font-display:swap}
+</style>
+<script>(function(){var h=document.documentElement;h.classList.add("fp");var d=false;function go(){if(d)return;d=true;h.classList.remove("fp");h.classList.add("fl")}if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go)}setTimeout(go,900)})();</script>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr" id="hdr">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img class="bmark" src="mark.svg" alt="Dave Yoon" width="20" height="28"></a>
+    <div class="nav-right">
+      <nav class="nav-links" aria-label="Primary"><a href="index.html#work">Work</a><a href="index.html#how">Approach</a><a href="about.html">About</a><a href="resume.pdf" target="_blank" rel="noopener">Resume</a><a href="index.html#contact">Contact</a></nav>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="pagetop"><div class="wrap"><a class="backlink" href="index.html#work"><span class="ar">&larr;</span> Selected work</a></div></section><section class="csh"><div class="wrap"><p class="eyebrow">Monument &middot; AI design engineering consultant &middot; 2026</p><h1>Monument, a prototyping sandbox with rails</h1><p class="lead">Monument's designers and PMs wanted to prototype with AI. What comes with that is design-system drift, a front end wired to live data, and more generated UI than any one reviewer can check. I was hired for two months to build the environment and the guardrails that made the speed safe to keep.</p><div class="csmeta"><div><p class="k">Role</p><p class="v">AI design engineering consultant. Two-month engagement.</p></div><div><p class="k">Scope</p><p class="v">Prototyping sandbox, guardrail skills, prompt library</p></div><div><p class="k">Product</p><p class="v">Self-storage operations platform</p></div><div><p class="k">Timeline</p><p class="v">2026</p></div></div></div></section><section class="csfig"><div class="wrap"><div class="flow"><p class="flowlab">The sandbox, end to end</p><ol class="flowsteps"><li><b>01</b><div><h4>Production repo</h4><p>I read it first: what the API surface is, what CI blocks, what the pattern library already holds.</p></div></li><li><b>02</b><div><h4>An agent strips the API surface</h4><p>The real endpoints come out. A data contract layer stands in, so the sandbox behaves like production without touching it.</p></div></li><li><b>03</b><div><h4>Front-end sandbox, mock data</h4><p>Designers and PMs generate against the contract and put work in front of customers in days.</p><p class="branch">Pattern missing from the library? It is not invented here. It routes to design as a ticket.</p></div></li><li><b>04</b><div><h4>Five skills as guardrails</h4><p>Design-system compliance, schema validation, PR scope classification, handoff readiness, visual regression narrative. They run during generation, not as corrections after.</p></div></li><li><b>05</b><div><h4>CI takes the mechanical failures</h4><p>What fails on rules never reaches a reviewer, so the human review left is judgment.</p></div></li><li><b>06</b><div><h4>A handoff doc travels with the PR</h4><p>Endpoints used, fields rendered, components mapped, known limits. Engineers get context, not just code.</p></div></li></ol></div></div></section><section class="csbody"><div class="wrap"><div class="csblock"><h2>The problem</h2><div class="body"><p>The team could generate UI faster than it could review it. Claude did not know their component library existed, so it invented things that looked close enough to ship, and the design system eroded one merged PR at a time. The obvious fix, giving everyone a sandbox wired to the real APIs, would have handed production data to people who had no reason to be holding it. And every piece of generated work funnelled through a single design reviewer, who became the bottleneck for the whole experiment.</p></div></div><div class="csblock"><h2>What I did</h2><div class="body"><p>I started in the repository, not in Figma. What the API surface looked like, what the CI actually blocked, whether the Storybook was complete enough to build from. Then I stood up a front-end-only environment where an agent read the real API surface and stripped it, replaced by a <b>data contract layer</b> so prototypes behaved like production without reaching it.</p><p>The guardrails went in as skills, so they shape the work while it is being generated rather than catching it afterward: design-system compliance that pulls only from their existing Storybook, schema validation against the contract, PR scope classification, dev handoff readiness, and a visual regression narrative. A pattern that did not exist in the library did not get invented in a prototype. It left as a ticket for the design team to decide on.</p><p>Around that I left them a versioned prompt library and a three-phase session structure, scaffold, generate, lock, so a good session became reusable instead of a thing one person happened to get right once.</p></div></div><div class="csblock"><h2>Why it holds</h2><div class="body"><p>Skills do not remove judgment, and I told them so. A compliance skill is only as good as the rules written into it, and it cannot catch a mismatch of intent. What the rails do is move human attention off the mechanical checks and onto the decisions that actually need a person. The teams that get this right are not the ones automating everything. They are the ones deliberate about which decisions belong to a skill and which belong to someone.</p></div></div><div class="csblock"><h2>Outcome</h2><div class="body"><div class="csmetrics"><div class="csmetric"><div class="big">1–2 weeks</div><div class="lbl">design to production, down from two or three sprints</div></div><div class="csmetric"><div class="big">5</div><div class="lbl">guardrail skills running during generation and in CI</div></div><div class="csmetric"><div class="big">0</div><div class="lbl">production data in the prototyping environment</div></div></div></div></div></div></section><section class="csstack"><div class="wrap"><p class="stacklabel">Built with</p><div class="sgrid"><div class="sgroup"><p class="sk">Environment</p><p class="sv">Front-end only sandbox &middot; mock data behind a data contract layer</p></div><div class="sgroup"><p class="sk">Guardrails</p><p class="sv">Five Claude skills: design-system compliance, schema validation, PR scope, handoff readiness, visual regression</p></div><div class="sgroup"><p class="sk">Pattern source</p><p class="sv">Their existing Storybook, as the only sanctioned source of components</p></div><div class="sgroup"><p class="sk">Routing</p><p class="sv">Missing patterns leave as tickets for the design team</p></div><div class="sgroup"><p class="sk">Practice</p><p class="sv">Versioned prompt library &middot; scaffold, generate, lock sessions</p></div></div></div></section><section class="section"><div class="wrap"><div class="csnext"><div><span class="lbl">Back</span><a class="big" href="drift.html">Drift</a></div><div style="text-align:right"><span class="lbl">Next</span><a class="big" href="autobound.html">Autobound &rarr;</a></div></div></div></section></main>
+<footer class="foot">
+  <span>&copy; 2026 Dave Yoon · day:on</span>
+  <span><a href="about.html">About</a> &middot; <a href="https://www.linkedin.com/in/dyoon92/" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="https://open.spotify.com/album/6nTm9OBeTh0E0wLBJftKO7" target="_blank" rel="noopener">Spotify</a> &middot; <a href="resume.pdf" target="_blank" rel="noopener">Resume</a> &middot; <a href="mailto:dave.yoon92@gmail.com">Email</a></span>
+</footer>
+</body>
+</html>

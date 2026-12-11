@@ -101,6 +101,13 @@
         <a class="clink" href="wedding-paige.html">Read the case study &rarr;</a>
       </article>
       <article class="card">
+        <div class="cimg"><img loading="lazy" decoding="async" sizes="(max-width:760px) 92vw, (max-width:1120px) 46vw, 300px" width="1200" height="750" src="assets/monument-1200.webp" srcset="assets/monument-480.webp 480w, assets/monument-960.webp 960w, assets/monument-1200.webp 1200w" alt="A guardrail skill file"></div>
+        <p class="tag">Consulting &middot; AI design engineering</p><h3>Monument</h3>
+        <p class="m"><b>1&ndash;2 weeks</b> design to production, from sprints</p>
+        <p>A prototyping sandbox with rails: mock data, five guardrail skills, and components only from their Storybook.</p>
+        <a class="clink" href="monument.html">Read the case study &rarr;</a>
+      </article>
+      <article class="card">
         <div class="cimg"><img loading="lazy" decoding="async" sizes="(max-width:760px) 92vw, (max-width:1120px) 46vw, 300px" width="1280" height="620" src="assets/drift-1280.webp" srcset="assets/drift-480.webp 480w, assets/drift-960.webp 960w, assets/drift-1280.webp 1280w" alt="Drift"></div>
         <p class="tag">Design-system tooling · Solo</p><h3>Drift</h3>
         <p class="m"><b>~70%</b> of drift caught before merge</p>
@@ -193,6 +200,26 @@
         <p class="toolstrip"><span>Most days</span>Claude Code · Figma · Next.js, React, TypeScript · Python, FastAPI · LangGraph, LangChain · Postgres, Prisma · AWS ECS, SQS, Terraform · Playwright</p>
   </div>
 </section>
+
+<section class="section tone" id="repo">
+  <div class="wrap">
+    <div class="shead reveal"><h2>I read the repo first</h2><span>Before I design anything</span></div>
+    <div class="repogrid">
+      <div class="reveal">
+        <p class="lede" style="max-width:46ch;margin:0 0 18px">Most design leaders inherit a codebase and start drawing. I spend the first week reading it, because on an agentic team the repo decides how fast design is allowed to move.</p>
+        <p style="max-width:46ch;margin:0;color:var(--ink-2)">If the intent is not written down, the gates do not hold and the pattern library is not reachable, AI does not make the team faster. It makes the mess faster. The answers below tell me where the speed is actually being lost and what to build first, so design and engineering move at the same pace instead of negotiating one handoff at a time.</p>
+      </div>
+      <ul class="audit reveal">
+        <li><b>Intent</b><span>Is there an AGENTS.md or CLAUDE.md, and does it tell an agent anything true? Do specs drive high- and low-level design, or does intent live in tickets?</span></li>
+        <li><b>Contract</b><span>Requirements in EARS, or prose nobody can test? A testing strategy, or tests written after the fact to go green?</span></li>
+        <li><b>Gates</b><span>What do the CI checks actually block, and what can reach production without a human looking at it?</span></li>
+        <li><b>Shape</b><span>How many environments, and do they have parity? Is the API layer a BFF, or does the front end reach for everything?</span></li>
+        <li><b>System</b><span>Is there a Storybook or pattern library worth building from, and anything that audits pushed front-end code back against it?</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 
 <!-- STORY / ARTIST CHAPTER -->
 <section class="section story" id="story">
