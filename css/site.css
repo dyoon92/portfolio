@@ -180,12 +180,14 @@ h1 em,h2 em,h3 em{font-style:italic;font-weight:inherit}
 .toolstrip span{display:block;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-size:11px;margin-bottom:6px}
 .tlink{color:#2F6F67;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(47,111,103,.4)}
 .tlink:hover{text-decoration-color:currentColor}
-.editor{border:1px solid var(--line-2);overflow:hidden;background:#17140F}
-.ed-tabs{display:flex;gap:3px;padding:9px 11px;background:#1E1A14;border-bottom:1px solid #2A251D}
-.ed-tabs .t{font-family:var(--mono);font-size:11.5px;color:#8A8274;background:transparent;border:0;padding:6px 11px;cursor:pointer}
-.ed-tabs .t.on{background:#2C2720;color:#E7E0D3}
-.ed-body{padding:17px 19px;font-family:var(--mono);font-size:12px;line-height:1.85;color:#C9C2B4;white-space:pre-wrap}
-.ed-body .ln{display:inline-block;width:20px;color:#5A5447}.ed-body .c{color:#6E6758}.ed-body .k{color:#D08C78}.ed-body .a{color:#9BBE86}.ed-body .s{color:#D8B089}
+.editor{border:1px solid var(--panel-line);overflow:hidden;background:var(--panel);border-radius:var(--panel-r)}
+.ed-tabs{display:flex;gap:3px;padding:9px 11px;background:var(--surface-2);border-bottom:1px solid var(--line)}
+.ed-tabs .t{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);background:transparent;border:0;padding:6px 11px;border-radius:3px}
+.ed-tabs button.t{cursor:pointer}
+.ed-tabs button.t:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.ed-tabs .t.on{background:var(--panel);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.ed-body{padding:17px 19px;font-family:var(--mono);font-size:12px;line-height:1.85;color:#3A3B35;white-space:pre-wrap}
+.ed-body .ln{display:inline-block;width:20px;color:var(--ink-3)}.ed-body .c{color:#6B6D65}.ed-body .k{color:#9A4433}.ed-body .a{color:#2F6F67}.ed-body .s{color:#86662F}
 
 /* ---- the story / artist chapter ---- */
 .story{background:var(--night);color:#ECE4D3;position:relative;overflow:hidden}
@@ -426,3 +428,9 @@ html.fp .hero .herotext>*,html.fp .hero .herofig{animation-play-state:paused}
 .audit.skills b{font-family:var(--mono);text-transform:none;letter-spacing:0;font-size:13.5px}
 .chainnote{margin-top:16px;font-size:14px;line-height:1.6;color:var(--ink-3)}
 .chainnote b{font-family:var(--mono);font-size:13px;color:var(--ink-2)}
+
+/* a filename label, not a tab: nothing here is clickable */
+.edlabel{display:flex;align-items:baseline;gap:14px;padding:12px 16px;background:var(--surface-2);border-bottom:1px solid var(--line)}
+.edlabel .fname{font-family:var(--mono);font-size:12px;color:var(--ink)}
+.edlabel .fpath{font-family:var(--mono);font-size:11.5px;color:var(--ink-3)}
+

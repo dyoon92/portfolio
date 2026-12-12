@@ -83,7 +83,7 @@
         <p>Led design and strategy for JPMorgan Chase's internal agent builder. It grew from one engineer's canvas demo into a governed, self-serve platform now used across the firm: more than 2,700 agents across 1,200 use cases, most live in under thirty minutes.</p>
         <a class="arrowlink" href="/agent-studio/">Read the case study <span class="ar">&rarr;</span></a>
       </div>
-      <div class="fig"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>agentstudio.internal / evaluations</span></div><img loading="lazy" decoding="async" sizes="(max-width:900px) 92vw, 1100px" width="1352" height="750" src="assets/agent-studio-1352.webp" srcset="assets/agent-studio-480.webp 480w, assets/agent-studio-960.webp 960w, assets/agent-studio-1352.webp 1352w" alt="Agent Studio evaluations"></div></div>
+      <div class="fig"><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>agentstudio.internal / evaluations</span></div><img loading="lazy" decoding="async" sizes="(max-width:900px) 92vw, 1100px" width="1352" height="750" src="assets/agent-studio-1352.webp" srcset="assets/agent-studio-480.webp 480w, assets/agent-studio-960.webp 960w, assets/agent-studio-1352.webp 1352w" alt="Agent Studio evaluations"></div></div>
     </article>
     <div class="cards reveal">
       <article class="card ep">
@@ -428,7 +428,7 @@ function initWave(){
   addEventListener('popstate',function(){ var u=new URL(location.href); get(u).then(function(h){ swap(h,u,false); }).catch(function(){ location.reload(); }); });
   history.replaceState({soft:1},'',location.href);
   // warm the cache for the pages linked from here
-  addEventListener('load',function(){ setTimeout(function(){ document.querySelectorAll('a[href$=".html"]').forEach(function(a){ var u=internal(a); if(u&&u.pathname!==location.pathname) get(u).catch(function(){}); }); },1200); });
+  addEventListener('load',function(){ setTimeout(function(){ document.querySelectorAll('a[href^="/"]').forEach(function(a){ var u=internal(a); if(u&&u.pathname!==location.pathname) get(u).catch(function(){}); }); },1200); });
 })();
 
 initPage();
