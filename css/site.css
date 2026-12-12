@@ -416,8 +416,9 @@ html.fp .hero .herotext>*,html.fp .hero .herofig{animation-play-state:paused}
 .inv figcaption{margin-top:16px;font-size:13.5px;color:var(--ink-3)}
 
 /* code figure, reusing the editor language */
-.codefig{margin:26px 0 0}
-.codefig .ed-body{max-height:none;overflow-x:auto;white-space:pre}
+.codefig{margin:26px 0 0;border-radius:var(--panel-r)}
+.codefig .ed-body{max-height:none;overflow-x:auto;white-space:pre;font-size:13px;line-height:1.8}
+.codefig figcaption{background:var(--paper);padding:14px 19px;margin:0;border-top:1px solid var(--line)}
 .codefig .ed-tabs .t{font-family:var(--mono)}
 .codefig figcaption{margin-top:14px;font-size:13.5px;line-height:1.55;color:var(--ink-3)}
 
