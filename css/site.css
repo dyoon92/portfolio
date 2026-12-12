@@ -373,3 +373,6 @@ html.fp .hero .herotext>*,html.fp .hero .herofig{animation-play-state:paused}
 .shots figcaption{padding:11px 14px;font-size:13.5px;line-height:1.5;color:var(--ink-3);border-top:1px solid var(--line)}
 .shotnote{margin-top:16px;font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-3)}
 @media(min-width:900px){.shots{grid-template-columns:1fr 1fr}.shots .frame:first-child{grid-column:1 / -1}}
+.shots .frame.wide{grid-column:1 / -1}
+.csfig .frame.wide img{width:100%;height:auto;display:block}
+.flowlab.shotgap{margin-top:30px}
