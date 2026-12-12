@@ -373,8 +373,6 @@ html.fp .hero .herotext>*,html.fp .hero .herofig{animation-play-state:paused}
 .shots figcaption{padding:11px 14px;font-size:13.5px;line-height:1.5;color:var(--ink-3);border-top:1px solid var(--line)}
 .shotnote{margin-top:16px;font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-3)}
 @media(min-width:900px){.shots{grid-template-columns:1fr 1fr}.shots .frame:first-child{grid-column:1 / -1}}
-.shots .frame.wide{grid-column:1 / -1}
-.csfig .frame.wide img{width:100%;height:auto;display:block}
 .flowlab.shotgap{margin-top:30px}
 
 /* consulting client strip */
@@ -390,3 +388,32 @@ html.fp .hero .herotext>*,html.fp .hero .herofig{animation-play-state:paused}
   .clients li{grid-column:span 2}
 }
 @media(min-width:1120px){.clients li{grid-column:span 1}.clients li{display:grid;grid-template-columns:1fr;gap:3px}}
+
+/* three design-system situations */
+.modes{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--panel-r);overflow:hidden}
+.mode{background:var(--panel);padding:26px 24px 24px;display:flex;flex-direction:column}
+.mode .mn{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 16px}
+.mode h3{font-size:clamp(23px,2.4vw,28px);margin:0 0 4px;letter-spacing:-.01em}
+.mode .ms{font-family:var(--mono);font-size:12px;color:var(--ink-3);margin:0 0 16px}
+.mode p{margin:0 0 12px;font-size:15px;line-height:1.6;color:var(--ink-2)}
+.mode .mf{margin:auto 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:14px;line-height:1.55;color:var(--ink-3)}
+.mode .mf b{color:var(--ink)}
+@media(min-width:820px){.modes{grid-template-columns:1fr 1fr 1fr}}
+
+/* component inventory */
+.inv{margin:26px 0 0;padding:22px 24px 20px;background:var(--panel);border:1px solid var(--panel-line);border-radius:var(--panel-r)}
+.invlab{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;color:var(--ink-3);margin:0 0 16px}
+.inv ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:7px}
+.inv li{font-family:var(--mono);font-size:12.5px;color:var(--ink-2);padding:6px 9px;background:var(--surface);border:1px solid var(--line);border-radius:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.inv figcaption{margin-top:16px;font-size:13.5px;color:var(--ink-3)}
+
+/* code figure, reusing the editor language */
+.codefig{margin:26px 0 0}
+.codefig .ed-body{max-height:none;overflow-x:auto;white-space:pre}
+.codefig .ed-tabs .t{font-family:var(--mono)}
+.codefig figcaption{margin-top:14px;font-size:13.5px;line-height:1.55;color:var(--ink-3)}
+
+/* skill chain */
+.audit.skills b{font-family:var(--mono);text-transform:none;letter-spacing:0;font-size:13.5px}
+.chainnote{margin-top:16px;font-size:14px;line-height:1.6;color:var(--ink-3)}
+.chainnote b{font-family:var(--mono);font-size:13px;color:var(--ink-2)}
