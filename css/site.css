@@ -588,3 +588,18 @@ html.imgfx .fadein{opacity:0}
 html.imgfx .fadein.r{opacity:1;transition:opacity .5s ease}
 .wrow .wthumb img,.card .cimg img,.csfig img,.shots img,.still img{background:var(--surface-2)}
 .hero .herofig img,.ph img{background:#2A2420}
+
+/* motif beside the story header */
+.storyhead{display:grid;gap:clamp(22px,4vw,46px);align-items:center;margin:0 0 clamp(36px,6vw,64px)}
+@media(min-width:900px){.storyhead{grid-template-columns:1.02fr .98fr}}
+.storyhead .storyhead-text h2{margin:14px 0 0}
+.storyhead .storyhead-text .intro{margin-top:20px}
+.storyhead .bridge{margin:0;max-width:none;width:100%}
+
+/* pipe: clip the amber Release node to the container's rounding */
+.pipe{overflow:hidden}
+.pnode:last-child{border-radius:0}
+
+/* type rule: Hanken for all headings and labels; Fraunces italic only for the lyrical voice lines */
+.pnode b,.beat b,.endmark p{font-family:var(--sans);font-weight:700}
+.moment p,.story .capline{font-style:italic}
