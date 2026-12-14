@@ -140,12 +140,6 @@
     <div class="howgrid">
       <div class="reveal">
         <p class="lede" style="max-width:44ch;margin:0">I work spec-first, using <a class="tlink" href="https://github.com/jszmajda/lid" target="_blank" rel="noopener">Linked-Intent Development</a>. Every feature starts as a written spec in EARS notation, through high- and low-level design, tests, and an implementation plan, versioned in the repo. People and coding agents build from the same source, and CI fails a pull request that drifts from the spec.</p>
-        <ul class="howsteps">
-          <li><b>EARS</b><span>Requirements as plain, testable statements</span></li>
-          <li><b>HLD / LLD</b><span>Architecture, then the detailed design</span></li>
-          <li><b>Tests</b><span>Acceptance criteria before the build</span></li>
-          <li><b>Ship</b><span>The UI follows the spec, in real code</span></li>
-        </ul>
         <p style="max-width:44ch;margin:18px 0 0;color:var(--ink-2)">I prototype in the real repo, in React that follows the team's own structure, so the work lifts and shifts into production instead of being rebuilt. And I build to the backend: I read its structure, the BFFs or whatever the pattern is, read the API contracts, and test the endpoints in Swagger. The prototype reflects what is actually buildable, not vibed out of imagination.</p>
 
 
@@ -186,11 +180,11 @@
     <div class="shead reveal"><h2>I read the repo first</h2><span>Before I design anything</span></div>
     <p class="lede reveal" style="max-width:58ch;margin:0 0 clamp(28px,4vw,44px)">On an agentic team the repo decides how fast design can move. If intent is not written down and the gates do not hold, AI does not make the team faster, it makes the mess faster. So before I draw anything, I read for five things.</p>
     <ul class="audit auditgrid reveal">
-      <li><b>Intent</b><span>An AGENTS.md or CLAUDE.md that tells an agent the truth, and specs that drive design.</span></li>
-      <li><b>Contract</b><span>Requirements written so they can fail, with the tests derived from them.</span></li>
-      <li><b>Gates</b><span>What the CI checks actually block, and what reaches production unseen.</span></li>
-      <li><b>Shape</b><span>Environment parity, and an aggregation layer with an owned contract.</span></li>
-      <li><b>System</b><span>A Storybook worth building from, and anything that audits code back against it.</span></li>
+      <li><span class="ic" aria-hidden="true"><svg viewBox='0 0 24 24' fill='none'><circle cx='12' cy='12' r='8.2' stroke='currentColor' stroke-width='1.6'/><circle cx='12' cy='12' r='3.4' stroke='currentColor' stroke-width='1.6'/><circle cx='12' cy='12' r='1' fill='currentColor'/></svg></span><b>Intent</b><span>An AGENTS.md or CLAUDE.md that tells an agent the truth, and specs that drive design.</span></li>
+      <li><span class="ic" aria-hidden="true"><svg viewBox='0 0 24 24' fill='none'><path d='M6 3h8l4 4v14H6z' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><path d='M14 3v4h4' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><path d='M9 13h6M9 16.5h4' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/></svg></span><b>Contract</b><span>Requirements written so they can fail, with the tests derived from them.</span></li>
+      <li><span class="ic" aria-hidden="true"><svg viewBox='0 0 24 24' fill='none'><path d='M12 3l7 3v5c0 4.6-3 7.6-7 9-4-1.4-7-4.4-7-9V6z' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><path d='M9 12l2 2 4-4' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/></svg></span><b>Gates</b><span>What the CI checks actually block, and what reaches production unseen.</span></li>
+      <li><span class="ic" aria-hidden="true"><svg viewBox='0 0 24 24' fill='none'><path d='M12 3l9 5-9 5-9-5z' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><path d='M3 13l9 5 9-5' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/></svg></span><b>Shape</b><span>Environment parity, and an aggregation layer with an owned contract.</span></li>
+      <li><span class="ic" aria-hidden="true"><svg viewBox='0 0 24 24' fill='none'><rect x='4' y='4' width='7' height='7' rx='1.6' stroke='currentColor' stroke-width='1.6'/><rect x='13' y='4' width='7' height='7' rx='1.6' stroke='currentColor' stroke-width='1.6'/><rect x='4' y='13' width='7' height='7' rx='1.6' stroke='currentColor' stroke-width='1.6'/><rect x='13' y='13' width='7' height='7' rx='1.6' stroke='currentColor' stroke-width='1.6'/></svg></span><b>System</b><span>A Storybook worth building from, and anything that audits code back against it.</span></li>
     </ul>
   </div>
 </section>

@@ -646,3 +646,9 @@ html.imgfx .fadein.r{opacity:1;transition:opacity .5s ease}
 .auditgrid li{display:block;padding:18px 0;border-top:1px solid var(--band-line);border-bottom:none}
 .auditgrid b{display:block;margin-bottom:7px;padding-top:0}
 .auditgrid span{display:block;font-size:14.5px;line-height:1.5}
+
+
+/* repo audit icons */
+.auditgrid .ic{display:block;color:var(--accent);margin:0 0 14px}
+.auditgrid .ic svg{width:26px;height:26px;display:block}
+.auditgrid li{padding:22px 0}
