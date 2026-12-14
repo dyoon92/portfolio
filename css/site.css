@@ -633,3 +633,7 @@ html.imgfx .fadein.r{opacity:1;transition:opacity .5s ease}
 /* both CTA arrow-circles white with a dark arrow (match See the work) */
 .btn-primary .chip{background:#fff;color:var(--ink)}
 .btn-primary:hover .chip{background:var(--ink);color:#fff}
+
+/* story-chapter inline link (copper, legible on the dusky-blue stage) */
+.story .intro a{color:#D97E42;text-decoration:underline;text-decoration-color:rgba(217,126,66,.5);text-underline-offset:3px}
+.story .intro a:hover{text-decoration-color:currentColor}
