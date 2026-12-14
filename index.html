@@ -146,7 +146,7 @@
           <li><b>Tests</b><span>Acceptance criteria before the build</span></li>
           <li><b>Ship</b><span>The UI follows the spec, in real code</span></li>
         </ul>
-        <p style="max-width:44ch;margin:18px 0 0;color:var(--ink-2)">I prototype inside the real repo, in React that follows the team's own structure, so the work lifts and shifts straight into production instead of being rebuilt. What sets it apart is that I build to the backend too: I read how it is structured, the BFFs or whatever pattern it uses, read the API contracts, and test individual endpoints in Swagger to see what is actually possible. The prototype is grounded in the real system, not vibed out of imagination.</p>
+        <p style="max-width:44ch;margin:18px 0 0;color:var(--ink-2)">I prototype in the real repo, in React that follows the team's own structure, so the work lifts and shifts into production instead of being rebuilt. And I build to the backend: I read its structure, the BFFs or whatever the pattern is, read the API contracts, and test the endpoints in Swagger. The prototype reflects what is actually buildable, not vibed out of imagination.</p>
 
 
       </div>
@@ -170,10 +170,10 @@
       </div>
         <p class="howsub">Where the agents come in</p>
         <ul class="howsteps loop">
-          <li><b>Intent</b><span>I write the HLD, LLD and EARS specs with Claude Code, and the repo carries them in AGENTS.md, CLAUDE.md and project skills</span></li>
-          <li><b>Build</b><span>Agents implement against the spec; I design the interface and review every diff against it in the editor</span></li>
-          <li><b>Gate</b><span>Unit, Playwright and axe runs, an eval harness for the agent, and a CI check that blocks spec drift</span></li>
-          <li><b>Ship</b><span>Containers to ECS through Terraform, the web app to Vercel, specs updated first when the plan changes</span></li>
+          <li><b>Intent</b><span>Specs written with Claude Code, carried in the repo as AGENTS.md, CLAUDE.md and skills</span></li>
+          <li><b>Build</b><span>Agents implement the spec; I design the UI and review every diff against it</span></li>
+          <li><b>Gate</b><span>Unit, Playwright and axe, an agent eval harness, and CI that blocks spec drift</span></li>
+          <li><b>Ship</b><span>Containers to ECS via Terraform, web app to Vercel, specs updated first</span></li>
         </ul>
       </div>
     </div>
@@ -184,19 +184,14 @@
 <section class="section tone" id="repo">
   <div class="wrap">
     <div class="shead reveal"><h2>I read the repo first</h2><span>Before I design anything</span></div>
-    <div class="repogrid">
-      <div class="reveal">
-        <p class="lede" style="max-width:44ch;margin:0 0 16px">Most design leaders inherit a codebase and start drawing. I spend the first week reading it, because on an agentic team the repo decides how fast design can move.</p>
-        <p style="max-width:44ch;margin:0;color:var(--ink-2)">If intent is not written down and the gates do not hold, AI does not make the team faster. It makes the mess faster.</p>
-      </div>
-      <ul class="audit reveal">
-        <li><b>Intent</b><span>Is there an AGENTS.md or CLAUDE.md that tells an agent anything true, and do specs drive the design?</span></li>
-        <li><b>Contract</b><span>Are requirements written so they can fail, in EARS or similar, and did the tests come from them?</span></li>
-        <li><b>Gates</b><span>What do the CI checks actually block, and what reaches production unseen?</span></li>
-        <li><b>Shape</b><span>Do the environments have parity, and is there an aggregation layer with an owned contract?</span></li>
-        <li><b>System</b><span>A Storybook worth building from, and anything that audits pushed code back against it?</span></li>
-      </ul>
-    </div>
+    <p class="lede reveal" style="max-width:58ch;margin:0 0 clamp(28px,4vw,44px)">On an agentic team the repo decides how fast design can move. If intent is not written down and the gates do not hold, AI does not make the team faster, it makes the mess faster. So before I draw anything, I read for five things.</p>
+    <ul class="audit auditgrid reveal">
+      <li><b>Intent</b><span>An AGENTS.md or CLAUDE.md that tells an agent the truth, and specs that drive design.</span></li>
+      <li><b>Contract</b><span>Requirements written so they can fail, with the tests derived from them.</span></li>
+      <li><b>Gates</b><span>What the CI checks actually block, and what reaches production unseen.</span></li>
+      <li><b>Shape</b><span>Environment parity, and an aggregation layer with an owned contract.</span></li>
+      <li><b>System</b><span>A Storybook worth building from, and anything that audits code back against it.</span></li>
+    </ul>
   </div>
 </section>
 

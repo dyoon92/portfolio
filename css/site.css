@@ -602,7 +602,7 @@ html.imgfx .fadein.r{opacity:1;transition:opacity .5s ease}
 
 /* type rule: Hanken for all headings and labels; Fraunces italic only for the lyrical voice lines */
 .pnode b,.beat b,.endmark p{font-family:var(--sans);font-weight:700}
-.moment p,.story .capline{font-style:italic}
+.moment p:not(.mk),.story .capline{font-style:italic}
 
 /* quote cards: bottom-align the attribution so names line up across all three */
 .quote figcaption{margin-top:auto}
@@ -637,3 +637,12 @@ html.imgfx .fadein.r{opacity:1;transition:opacity .5s ease}
 /* story-chapter inline link (copper, legible on the dusky-blue stage) */
 .story .intro a{color:#D97E42;text-decoration:underline;text-decoration-color:rgba(217,126,66,.5);text-underline-offset:3px}
 .story .intro a:hover{text-decoration-color:currentColor}
+
+
+/* repo audit: scannable grid instead of a tall text list */
+.auditgrid{display:grid;grid-template-columns:1fr;column-gap:clamp(24px,3vw,44px)}
+@media(min-width:600px){.auditgrid{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.auditgrid{grid-template-columns:repeat(3,1fr)}}
+.auditgrid li{display:block;padding:18px 0;border-top:1px solid var(--band-line);border-bottom:none}
+.auditgrid b{display:block;margin-bottom:7px;padding-top:0}
+.auditgrid span{display:block;font-size:14.5px;line-height:1.5}
