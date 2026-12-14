@@ -668,3 +668,11 @@ html.imgfx .fadein.r{opacity:1;transition:opacity .5s ease}
 .toolrow .ic{display:inline-flex;color:var(--accent)}
 .toolrow .ic svg{width:17px;height:17px;display:block}
 .toolrow .lbl{font-family:var(--sans);font-size:13px;color:var(--ink);font-weight:500;white-space:nowrap}
+
+/* === clickable project thumbnails === */
+.thumblink{display:block;text-decoration:none;color:inherit;cursor:pointer}
+.fig .thumblink.framelink{display:block;border-radius:var(--r)}
+.wrow .wthumb{overflow:hidden;border-radius:var(--r)}
+.wrow .wthumb .thumblink{display:block;line-height:0}
+.wrow .wthumb img{transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .3s}
+.wrow .wthumb:hover img{transform:scale(1.04);border-color:var(--line-2)}
