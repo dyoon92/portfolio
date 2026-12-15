@@ -676,3 +676,11 @@ html.imgfx .fadein.r{opacity:1;transition:opacity .5s ease}
 .wrow .wthumb .thumblink{display:block;line-height:0}
 .wrow .wthumb img{transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .3s}
 .wrow .wthumb:hover img{transform:scale(1.04);border-color:var(--line-2)}
+
+/* === featured client testimonial === */
+.testlead{max-width:900px;margin:0 0 clamp(32px,4.5vw,50px)}
+.testlead blockquote{margin:0;font-family:var(--disp);font-weight:480;font-style:italic;font-size:clamp(21px,2.5vw,30px);line-height:1.34;letter-spacing:-.015em;color:var(--ink)}
+.testlead blockquote::before{content:"\201C";font-family:var(--disp);font-style:normal;font-weight:600;font-size:52px;line-height:1;color:var(--accent);display:block;height:30px}
+.testlead figcaption{margin-top:18px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.testlead figcaption b{font-family:var(--sans);font-weight:650;font-size:15px;color:var(--ink)}
+.testlead figcaption span{font-family:var(--sans);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
