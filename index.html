@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dave Yoon · Agentic AI design engineer</title>
+<meta name="description" content="Dave Yoon, agentic AI design leader and design engineer. Leads the agentic AI UX team at JPMorgan Chase: the SDKs, tools, evaluation and serving behind AI products that work, and the specs and guardrails that let a team ship them.">
+<link rel="canonical" href="https://daveyoon.co/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="icon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="shortcut icon" href="favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dave Yoon">
+<meta property="og:title" content="Dave Yoon · Agentic AI design engineer">
+<meta property="og:description" content="Dave Yoon, agentic AI design leader and design engineer. Leads the agentic AI UX team at JPMorgan Chase: the SDKs, tools, evaluation and serving behind AI products that work, and the specs and guardrails that let a team ship them.">
+<meta property="og:image" content="https://daveyoon.co/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://daveyoon.co/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dave Yoon · Agentic AI design engineer">
+<meta name="twitter:description" content="Dave Yoon, agentic AI design leader and design engineer. Leads the agentic AI UX team at JPMorgan Chase: the SDKs, tools, evaluation and serving behind AI products that work, and the specs and guardrails that let a team ship them.">
+<meta name="twitter:image" content="https://daveyoon.co/og.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Dave Yoon">
+<meta name="theme-color" content="#1B1613">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Dave Yoon","url":"https://daveyoon.co/","image":"https://daveyoon.co/og.png","jobTitle":"Agentic AI Design Engineer","worksFor":{"@type":"Organization","name":"JPMorgan Chase"},"knowsAbout":["Agentic AI","AI UX","Design engineering","Design systems","Model evaluation","MCP","Spec-driven development"],"sameAs":["https://www.linkedin.com/in/dyoon92","https://catchdrift.ai","https://weddingpaige.com","https://open.spotify.com/album/6nTm9OBeTh0E0wLBJftKO7"]}</script>
+<link rel="preload" href="fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/HankenGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/JetBrainsMono.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Fraunces";src:url("fonts/Fraunces.woff2") format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url("fonts/Fraunces-Italic.woff2") format("woff2");font-weight:300 700;font-style:italic;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("fonts/HankenGrotesk.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url("fonts/JetBrainsMono.woff2") format("woff2");font-weight:100 800;font-display:swap}
+</style>
+<script>(function(){var h=document.documentElement;h.classList.add("fp");var d=false;function go(){if(d)return;d=true;h.classList.remove("fp");h.classList.add("fl")}if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go)}setTimeout(go,900)})();</script>
+<script>document.addEventListener("DOMContentLoaded",function(){var h=document.documentElement;h.classList.add("imgfx");var sel=".frame img,.wthumb img,.cimg img,.ph img,.still img,.csfig img,.herofig img";function fx(r){(r||document).querySelectorAll(sel).forEach(function(im){if(im.__fx)return;im.__fx=1;im.classList.add("fadein");if(im.complete&&im.naturalWidth)im.classList.add("r");else{im.addEventListener("load",function(){im.classList.add("r")});im.addEventListener("error",function(){im.classList.add("r")})}})}fx();window.__fxImages=fx})();</script>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr" id="hdr">
+  <div class="wrap nav">
+    <a class="brand" href="/"><img class="bmark" src="mark.svg" alt="Dave Yoon" width="20" height="28"></a>
+    <div class="nav-right">
+      <nav class="nav-links" aria-label="Primary"><a href="#work">Work</a><a href="#how">Approach</a><a href="/about/">About</a><a href="resume.pdf" target="_blank" rel="noopener">Resume</a><a href="#contact">Contact</a></nav>
+      <button class="listen" id="listenTop" aria-label="Listen to day:on">
+        <span class="ic"><svg viewBox="0 0 10 10"><path d="M1 0l8 5-8 5z"/></svg></span>
+        <span class="bars"><i></i><i></i><i></i><i></i></span>
+        Listen
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="herotext">
+      <h1 class="reveal">I spec it, design it, and <em>ship</em> it.</h1>
+      <div class="herolead reveal">
+        <p class="sub">Most AI design stops at the interface. Mine goes all the way down: the SDKs, tools, evaluation and serving that decide whether an agent actually works. I lead the agentic AI UX team at JPMorgan Chase, co-founded an AI-native startup, and write the code behind what I design, in the real repo and against the real APIs rather than mocked on top.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#work">See the work <span class="chip" aria-hidden="true">&#8599;</span></a>
+          <a class="btn btn-ghost" href="#how">How I build</a>
+        </div>
+        <!-- Q1 2027: flip back after comp calibration -->
+        <!-- <p class="status"><span class="dot"></span><span class="mono" style="text-transform:none">Open to AI design leadership roles (US Remote / NYC)</span></p> -->
+        <p class="status"><span class="dot"></span><span class="mono" style="text-transform:none">Conversations on agentic AI systems</span></p>
+      </div>
+    </div>
+    <div class="herofig reveal"><figure><img fetchpriority="high" sizes="(max-width:640px) 90vw, (max-width:900px) 34vw, 400px" src="assets/dave-portrait-940.webp" srcset="assets/dave-portrait-480.webp 480w, assets/dave-portrait-940.webp 940w" alt="Dave Yoon" width="940" height="1410"></figure></div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="section" id="work">
+  <div class="wrap">
+    <div class="shead reveal"><h2>Selected work</h2></div>
+    <article class="feature reveal">
+      <div>
+        <p class="tag">Enterprise AI · Design &amp; strategy lead</p>
+        <h3>Agent Studio, an enterprise AI platform</h3>
+        <p>Led design and strategy for JPMorgan Chase's internal agent builder. It grew from one engineer's canvas demo into a governed, self-serve platform now used across the firm: thousands of production agents across 1,000+ enterprise workflows, most live in under thirty minutes.</p>
+        <a class="arrowlink" href="/agent-studio/">Read the case study <span class="ar">&rarr;</span></a>
+      </div>
+      <!-- Agent Studio: abstracted schematic in place of a product screenshot -->
+      <div class="fig"><a class="thumblink framelink" href="/agent-studio/" aria-label="Agent Studio case study"><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Enterprise Agent Builder &middot; Evaluation Harness</span></div><svg viewBox="0 0 1200 660" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Agent Studio evaluation harness and spec-driven workflow schematic" style="width:100%;height:auto;display:block;background:#1B2630;font-family:'Hanken Grotesk',system-ui,sans-serif"><defs><marker id="agah" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9z" fill="#D97E42"/></marker></defs><text x="110" y="60" fill="#8A99A6" font-family="'JetBrains Mono',monospace" font-size="15" letter-spacing="2.5">SPEC-DRIVEN WORKFLOW</text><line x1="310" y1="119" x2="366" y2="119" stroke="#3A4854" stroke-width="2" marker-end="url(#agah)"/><line x1="570" y1="119" x2="626" y2="119" stroke="#3A4854" stroke-width="2" marker-end="url(#agah)"/><line x1="830" y1="119" x2="886" y2="119" stroke="#3A4854" stroke-width="2" marker-end="url(#agah)"/><rect x="110" y="90" width="200" height="58" rx="11" fill="#22303B" stroke="#35434F"/><text x="130" y="119" fill="#E8EDF1" font-size="20" font-weight="600">Spec</text><text x="130" y="138" fill="#8A99A6" font-family="'JetBrains Mono',monospace" font-size="12.5">EARS &middot; HLD/LLD</text><rect x="370" y="90" width="200" height="58" rx="11" fill="#22303B" stroke="#35434F"/><text x="390" y="119" fill="#E8EDF1" font-size="20" font-weight="600">Build</text><text x="390" y="138" fill="#8A99A6" font-family="'JetBrains Mono',monospace" font-size="12.5">React in the repo</text><rect x="630" y="90" width="200" height="58" rx="11" fill="#2A2320" stroke="#D97E42" stroke-width="1.5"/><text x="650" y="119" fill="#F0E4DA" font-size="20" font-weight="600">Eval</text><text x="650" y="138" fill="#D99A6E" font-family="'JetBrains Mono',monospace" font-size="12.5">95% gate</text><circle cx="812" cy="110" r="4" fill="#D97E42"/><rect x="890" y="90" width="200" height="58" rx="11" fill="#22303B" stroke="#35434F"/><text x="910" y="119" fill="#E8EDF1" font-size="20" font-weight="600">Serve</text><text x="910" y="138" fill="#8A99A6" font-family="'JetBrains Mono',monospace" font-size="12.5">Governed deploy</text><rect x="110" y="196" width="480" height="420" rx="14" fill="#1E2A34" stroke="#30404C"/><text x="132" y="234" fill="#9FB0BD" font-family="'JetBrains Mono',monospace" font-size="14" letter-spacing="1.5">AGENT EVALS</text><rect x="132" y="254" width="140" height="72" rx="9" fill="#243440" stroke="#334450"/><text x="146" y="281" fill="#8A99A6" font-family="'JetBrains Mono',monospace" font-size="11">PASS RATE</text><rect x="146" y="296" width="112" height="7" rx="3.5" fill="#2E3E4A"/><rect x="146" y="296" width="86" height="7" rx="3.5" fill="#D97E42"/><rect x="282" y="254" width="140" height="72" rx="9" fill="#243440" stroke="#334450"/><text x="296" y="281" fill="#8A99A6" font-family="'JetBrains Mono',monospace" font-size="11">LATENCY</text><rect x="296" y="296" width="112" height="7" rx="3.5" fill="#2E3E4A"/><rect x="296" y="296" width="54" height="7" rx="3.5" fill="#6E8A9A"/><rect x="432" y="254" width="140" height="72" rx="9" fill="#243440" stroke="#334450"/><text x="446" y="281" fill="#8A99A6" font-family="'JetBrains Mono',monospace" font-size="11">COST</text><rect x="446" y="296" width="112" height="7" rx="3.5" fill="#2E3E4A"/><rect x="446" y="296" width="40" height="7" rx="3.5" fill="#6E8A9A"/><rect x="132" y="342" width="440" height="80" rx="10" fill="#243440" stroke="#334450"/><text x="152" y="377" fill="#E8EDF1" font-size="17" font-weight="600">Eval run</text><text x="152" y="399" fill="#8A99A6" font-family="'JetBrains Mono',monospace" font-size="12.5">staging &middot; batch</text><rect x="470" y="369" width="86" height="26" rx="13" fill="#27372B"/><text x="489" y="387" fill="#86BE92" font-family="'JetBrains Mono',monospace" font-size="12.5">PASS</text><rect x="132" y="438" width="440" height="80" rx="10" fill="#243440" stroke="#334450"/><text x="152" y="473" fill="#E8EDF1" font-size="17" font-weight="600">Eval run</text><text x="152" y="495" fill="#8A99A6" font-family="'JetBrains Mono',monospace" font-size="12.5">staging &middot; batch</text><rect x="470" y="465" width="86" height="26" rx="13" fill="#3A2A28"/><text x="489" y="483" fill="#C98A7C" font-family="'JetBrains Mono',monospace" font-size="12.5">FAIL</text><rect x="132" y="534" width="440" height="60" rx="10" fill="#211D1A" stroke="#4A3A2E"/><text x="152" y="571" fill="#D99A6E" font-family="'JetBrains Mono',monospace" font-size="13">95% bar gates every deploy</text><rect x="630" y="196" width="460" height="420" rx="14" fill="#1E2A34" stroke="#30404C"/><text x="652" y="234" fill="#9FB0BD" font-family="'JetBrains Mono',monospace" font-size="14" letter-spacing="1.5">AGENT GRAPH</text><path d="M746 400 C790 400 790 330 834 330" fill="none" stroke="#D97E42" stroke-width="2" marker-end="url(#agah)"/><path d="M746 400 C790 400 790 470 834 470" fill="none" stroke="#D97E42" stroke-width="2" marker-end="url(#agah)"/><path d="M954 330 C998 330 998 400 1010 400" fill="none" stroke="#D97E42" stroke-width="2"/><path d="M954 470 C998 470 998 400 1010 400" fill="none" stroke="#D97E42" stroke-width="2" marker-end="url(#agah)"/><rect x="654" y="372" width="92" height="56" rx="11" fill="#243440" stroke="#334450"/><text x="700" y="405" fill="#E8EDF1" font-size="15" font-weight="600" text-anchor="middle">Input</text><rect x="834" y="302" width="120" height="56" rx="11" fill="#243440" stroke="#334450"/><text x="894" y="335" fill="#E8EDF1" font-size="15" font-weight="600" text-anchor="middle">Retriever</text><circle cx="946" cy="314" r="7" fill="#27372B"/><path d="M943 314l2 2 4-4" stroke="#86BE92" stroke-width="1.6" fill="none"/><rect x="834" y="442" width="120" height="56" rx="11" fill="#243440" stroke="#334450"/><text x="894" y="475" fill="#E8EDF1" font-size="15" font-weight="600" text-anchor="middle">Tool</text><circle cx="946" cy="454" r="7" fill="#27372B"/><path d="M943 454l2 2 4-4" stroke="#86BE92" stroke-width="1.6" fill="none"/><rect x="1010" y="372" width="56" height="56" rx="11" fill="#2A2320" stroke="#D97E42"/><text x="1038" y="405" fill="#F0E4DA" font-size="13" font-weight="600" text-anchor="middle">End</text><text x="652" y="588" fill="#8A99A6" font-family="'JetBrains Mono',monospace" font-size="12.5">Input &middot; retrieve &middot; act &middot; resolve, every step scored</text></svg></div></a></div>
+    </article>
+    <div class="worklist reveal"><article class="wrow"><div class="meat"><h3>Wedding Paige</h3><p class="wtag">AI-native startup &middot; Co-founder &amp; CEO</p><p>Co-founded it and lead it as CEO. An AI wedding planner for couples: Paige drafts the vendor emails, then reads the replies and keeps the budget, timeline and guest list current.</p><p class="wm"><b>Live</b> &middot; weddingpaige.com</p><a class="arrowlink" href="/wedding-paige/">Read the case study <span class="ar">&rarr;</span></a><a class="arrowlink" href="https://weddingpaige.com" target="_blank" rel="noopener" style="margin-left:20px">Visit the site <span class="ar">&#8599;</span></a></div><div class="wthumb"><a class="thumblink" href="/wedding-paige/" aria-label="Wedding Paige case study"><img loading="lazy" decoding="async" sizes="(max-width:900px) 92vw, 1100px" width="1211" height="908" src="assets/wedding-paige-1211.webp" srcset="assets/wedding-paige-480.webp 480w, assets/wedding-paige-960.webp 960w, assets/wedding-paige-1211.webp 1211w" alt="Wedding Paige"></a></div></article><article class="wrow"><div class="meat"><h3>SOMEDAY (EP)</h3><p class="wtag">day:on &middot; Produced with AI</p><p>Where the stack meets the stage: an EP produced with the agentic pipeline I designed.</p><p class="wm"><b>Suno &rarr; Claude &rarr; Logic</b>, solo</p><a class="arrowlink" href="https://open.spotify.com/album/6nTm9OBeTh0E0wLBJftKO7" target="_blank" rel="noopener">Listen on Spotify <span class="ar">&rarr;</span></a></div><div class="wthumb"><a class="thumblink" href="https://open.spotify.com/album/6nTm9OBeTh0E0wLBJftKO7" target="_blank" rel="noopener" aria-label="Listen to SOMEDAY on Spotify"><img loading="lazy" decoding="async" sizes="(max-width:900px) 92vw, 1100px" width="640" height="640" src="assets/someday-cover-640.webp" srcset="assets/someday-cover-480.webp 480w, assets/someday-cover-640.webp 640w" alt="SOMEDAY (EP)"></a></div></article><article class="wrow"><div class="meat"><h3>AI prototyping sandbox</h3><p class="wtag">Consulting &middot; Self-storage SaaS, under NDA</p><p>A sandbox where PMs build real features in the company&rsquo;s own design system, and five skills that capture intent before the build and hand engineers a PR after it.</p><p class="wm"><b>1&ndash;2 weeks</b> design to production, from sprints</p><a class="arrowlink" href="/self-storage/">Read the case study <span class="ar">&rarr;</span></a></div><div class="wthumb"><a class="thumblink" href="/self-storage/" aria-label="AI prototyping sandbox case study"><img loading="lazy" decoding="async" sizes="(max-width:900px) 92vw, 1100px" width="1200" height="780" src="assets/selfstorage-1200.webp" srcset="assets/selfstorage-480.webp 480w, assets/selfstorage-960.webp 960w, assets/selfstorage-1200.webp 1200w" alt="AI prototyping sandbox"></a></div></article><article class="wrow"><div class="meat"><h3>Drift</h3><p class="wtag">Design-system tooling &middot; Solo &middot; Live</p><p>A tool that measures how much of a React UI is built from the design system, in the editor and in CI. Live at catchdrift.ai.</p><p class="wm"><b>~70%</b> of drift caught before merge</p><a class="arrowlink" href="/drift/">Read the case study <span class="ar">&rarr;</span></a></div><div class="wthumb"><a class="thumblink" href="/drift/" aria-label="Drift case study"><img loading="lazy" decoding="async" sizes="(max-width:900px) 92vw, 1100px" width="1280" height="620" src="assets/drift-1280.webp" srcset="assets/drift-480.webp 480w, assets/drift-960.webp 960w, assets/drift-1280.webp 1280w" alt="Drift"></a></div></article><article class="wrow"><div class="meat"><h3>Design systems</h3><p class="wtag">Design systems &middot; Three situations</p><p>Adding the agent patterns Salt didn&rsquo;t ship with, owning Paige&rsquo;s 54-component library and writing 15 from scratch, and making a self-storage SaaS&rsquo;s library the only sanctioned source.</p><p class="wm"><b>Extend</b> &middot; <b>build</b> &middot; <b>enforce</b></p><a class="arrowlink" href="/design-systems/">Read the case study <span class="ar">&rarr;</span></a></div><div class="wthumb"><a class="thumblink" href="/design-systems/" aria-label="Design systems case study"><img loading="lazy" decoding="async" sizes="(max-width:900px) 92vw, 1100px" width="1200" height="750" src="assets/ds-card-1200.webp" srcset="assets/ds-card-480.webp 480w, assets/ds-card-960.webp 960w, assets/ds-card-1200.webp 1200w" alt="Design systems"></a></div></article><article class="wrow"><div class="meat"><h3>Autobound</h3><p class="wtag">AI startup &middot; Head of Design</p><p>An engine that turns buyer signals into hyper-personalized outreach.</p><p class="wm"><b>$0 &rarr; $150K</b> in new sales</p><a class="arrowlink" href="/autobound/">Read the case study <span class="ar">&rarr;</span></a></div><div class="wthumb"><a class="thumblink" href="/autobound/" aria-label="Autobound case study"><img loading="lazy" decoding="async" sizes="(max-width:900px) 92vw, 1100px" width="1600" height="892" src="assets/autobound-1600.webp" srcset="assets/autobound-480.webp 480w, assets/autobound-960.webp 960w, assets/autobound-1600.webp 1600w" alt="Autobound"></a></div></article></div>
+
+    <div class="clients reveal">
+      <p class="clab">Also, through the consulting practice</p>
+      <ul>
+        <li><b>Global Co Lab Network</b><span>Head of product since 2018. Two platforms connecting teens worldwide around the UN Sustainable Development Goals, with roughly 500% growth in users and sessions.</span></li>
+        <li><b>Wireless for Schools</b><span>Site and brand for a low-cost hotspot aimed at families in underserved communities, plus an AI-produced explainer film for parents who have never set one up.</span></li>
+        
+        
+        
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- MOMENT -->
+<section class="moment">
+  <div class="wrap">
+    <p class="mk reveal">What I care about</p>
+    <p class="reveal">AI only matters when a real person can <em>use</em> it. Everything else is a demo.</p>
+  </div>
+</section>
+
+<!-- STACK -->
+<section class="section tone" id="stack">
+  <div class="wrap">
+    <div class="shead reveal"><h2>The whole stack, surface to serving</h2></div>
+    <div class="stack">
+      <div class="layers reveal">
+        <div class="sl off"><span class="k">Interface</span><span class="d">where most AI design stops</span></div>
+        <div class="mine">
+          <span class="pulse" aria-hidden="true"></span>
+          <span class="lbl">I design and ship all of this</span>
+          <div class="sl"><span class="k">Agent SDK</span><span class="d">Orchestration, state, the loop</span></div>
+          <div class="sl"><span class="k">Tools &amp; MCP</span><span class="d">What the agent can do</span></div>
+          <div class="sl"><span class="k">Evaluations</span><span class="d">Whether it works, and keeps working</span></div>
+          <div class="sl"><span class="k">Serving &amp; infra</span><span class="d">Models, latency, cost, safety</span></div>
+        </div>
+      </div>
+      <p class="stacknote reveal">Each layer shapes what an agent can do and how it feels to use. I design across all of them and write the code that proves those decisions hold against the real backend and APIs.</p>
+    </div>
+  </div>
+</section>
+
+<!-- LEAD -->
+<section class="section" id="lead">
+  <div class="wrap">
+    <div class="shead reveal"><h2>How I scale a design org</h2></div>
+    <p class="lede reveal" style="max-width:62ch;margin:0">Shipping solo is table stakes. The leverage is turning a team into AI-native builders and holding one standard across the org.</p>
+    <ul class="audit auditgrid reveal" style="margin-top:28px">
+      <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M4 20c0-3 2.4-5 5-5s5 2 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M17 10l2.5-2.5L22 10M19.5 7.5V14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Designers into AI-native builders</b><span>I lead a team of product designers working in specs, evals and coded prototypes instead of static handoffs, so we ship what is actually buildable.</span></li>
+      <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 4.6-3 7.6-7 9-4-1.4-7-4.4-7-9V6z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>One standard across the org</b><span>I set the shared agentic UX patterns, human-in-the-loop safety rules and design-system enforcement that hold across product teams, not just my own.</span></li>
+      <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="5" r="2.4" stroke="currentColor" stroke-width="1.6"/><circle cx="5" cy="18" r="2.4" stroke="currentColor" stroke-width="1.6"/><circle cx="19" cy="18" r="2.4" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.4v4M10.2 13l-3.4 3M13.8 13l3.4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><b>Alignment at the top</b><span>I partner with Product, Engineering and ML Science leaders to turn ambiguous AI capability into a roadmap everyone can build against.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- HOW -->
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="shead reveal"><h2>How I build</h2></div>
+    <p class="lede reveal" style="max-width:62ch;margin:0">I work spec-first, using <a class="tlink" href="https://github.com/jszmajda/lid" target="_blank" rel="noopener">Linked-Intent Development</a>, and I start in the repo. Every feature begins as a written spec in EARS notation, through high- and low-level design, tests and an implementation plan, versioned so people and coding agents build from the same source. CI fails a pull request that drifts from the spec.</p>
+
+    <p class="howstep reveal"><span class="n">First I read the repo</span>, because on an agentic team it decides how fast design can move. I look for five things.</p>
+    <ul class="audit auditgrid reveal"><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx='12' cy='12' r='8.2' stroke='currentColor' stroke-width='1.6'/><circle cx='12' cy='12' r='3.4' stroke='currentColor' stroke-width='1.6'/><circle cx='12' cy='12' r='1' fill='currentColor'/></svg></span><b>Intent</b><span>An AGENTS.md or CLAUDE.md that tells an agent the truth, and specs that drive design.</span></li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d='M6 3h8l4 4v14H6z' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><path d='M14 3v4h4' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><path d='M9 13h6M9 16.5h4' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'/></svg></span><b>Contract</b><span>Requirements written so they can fail, with the tests derived from them.</span></li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d='M12 3l7 3v5c0 4.6-3 7.6-7 9-4-1.4-7-4.4-7-9V6z' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><path d='M9 12l2 2 4-4' stroke='currentColor' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/></svg></span><b>Gates</b><span>What the CI checks actually block, and what reaches production unseen.</span></li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d='M12 3l9 5-9 5-9-5z' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/><path d='M3 13l9 5 9-5' stroke='currentColor' stroke-width='1.6' stroke-linejoin='round'/></svg></span><b>Shape</b><span>Environment parity, and an aggregation layer with an owned contract.</span></li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x='4' y='4' width='7' height='7' rx='1.6' stroke='currentColor' stroke-width='1.6'/><rect x='13' y='4' width='7' height='7' rx='1.6' stroke='currentColor' stroke-width='1.6'/><rect x='4' y='13' width='7' height='7' rx='1.6' stroke='currentColor' stroke-width='1.6'/><rect x='13' y='13' width='7' height='7' rx='1.6' stroke='currentColor' stroke-width='1.6'/></svg></span><b>System</b><span>A Storybook worth building from, and anything that audits code back against it.</span></li></ul>
+
+    <p class="howstep reveal"><span class="n">Then the spec drives the build.</span> People and agents implement from the same EARS spec, and I review every diff against it in the editor.</p>
+    <div class="editorwrap reveal"><div class="editor reveal">
+        <div class="ed-tabs"><button class="t on" data-pane="spec">agent-studio.spec.md</button><button class="t" data-pane="tsx">dashboard.tsx</button></div>
+        <div class="ed-body" data-pane="spec"><span class="ln">1</span><span class="c"># Onboarding: requirement</span>
+<span class="ln">2</span><span class="k">WHEN</span> a new builder opens the studio,
+<span class="ln">3</span><span class="k">THE</span> system <span class="k">SHALL</span> ask three questions
+<span class="ln">4</span>and derive the workspace from the answers.
+<span class="ln">5</span>
+<span class="ln">6</span><span class="c"># Acceptance</span>
+<span class="ln">7</span><span class="a">- [x]</span> role, goal and starting point captured
+<span class="ln">8</span><span class="a">- [x]</span> tools provisioned from the use case
+<span class="ln">9</span><span class="a">- [ ]</span> time-to-first-agent <span class="s">&lt; 30 min</span></div>
+        <div class="ed-body" data-pane="tsx" hidden><span class="ln">1</span><span class="c">// dashboard.tsx, the code the spec produces</span>
+<span class="ln">2</span><span class="k">export function</span> <span class="s">Dashboard</span>({ role }) {
+<span class="ln">3</span>  <span class="k">const</span> ws = deriveWorkspace(role)
+<span class="ln">4</span>  <span class="k">return</span> &lt;<span class="s">Panel</span> steps={ws.nextSteps} /&gt;
+<span class="ln">5</span>}</div>
+      </div></div>
+
+    <p class="howcopy reveal" style="max-width:70ch">I prototype in the real repo, in React that follows the team's own structure, so the work lifts and shifts into production instead of being rebuilt. And I build to the backend: I read its structure, the BFFs or whatever the pattern is, read the API contracts, and test the endpoints in Swagger. The prototype reflects what is actually buildable, not vibed out of imagination.</p>
+
+    <p class="howsub reveal">Where the agents come in</p>
+    <ol class="agentflow reveal"><li><b>Intent</b><span>Specs written with Claude Code, carried in the repo as AGENTS.md, CLAUDE.md and skills</span></li><li><b>Build</b><span>Agents implement the spec; I design the UI and review every diff against it</span></li><li><b>Gate</b><span>Unit, Playwright and axe, an eval harness, and CI that blocks spec drift</span></li><li><b>Ship</b><span>Containers to ECS via Terraform, web app to Vercel, specs updated first</span></li></ol>
+
+    <p class="howsub reveal">Most days</p>
+    <ul class="toolrow reveal"><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><g stroke='currentColor' stroke-width='1.7' stroke-linecap='round'><path d='M12 3.5v4M12 16.5v4M3.5 12h4M16.5 12h4M6.1 6.1l2.6 2.6M15.3 15.3l2.6 2.6M17.9 6.1l-2.6 2.6M8.7 15.3l-2.6 2.6'/></g></svg></span><span class="lbl">Claude Code</span></li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><g fill='currentColor'><circle cx='9' cy='5.3' r='2.5'/><circle cx='15' cy='5.3' r='2.5'/><circle cx='9' cy='12' r='2.5'/><circle cx='15' cy='12' r='2.5'/><circle cx='9' cy='18.7' r='2.5'/></g></svg></span><span class="lbl">Figma</span></li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><g fill='none' stroke='currentColor' stroke-width='1.3'><circle cx='12' cy='12' r='1.7' fill='currentColor' stroke='none'/><ellipse cx='12' cy='12' rx='10' ry='4'/><ellipse cx='12' cy='12' rx='10' ry='4' transform='rotate(60 12 12)'/><ellipse cx='12' cy='12' rx='10' ry='4' transform='rotate(120 12 12)'/></g></svg></span><span class="lbl">React</span></li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><text x='12' y='17' font-family='ui-monospace,SFMono-Regular,monospace' font-size='12.5' font-weight='700' fill='currentColor' text-anchor='middle'>TS</text></svg></span><span class="lbl">TypeScript</span></li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><text x='12' y='17' font-family='ui-monospace,SFMono-Regular,monospace' font-size='12.5' font-weight='700' fill='currentColor' text-anchor='middle'>Py</text></svg></span><span class="lbl">Python</span></li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d='M13 2.5L4.5 13.5H11l-1 8 8.5-11.5H12z' fill='currentColor'/></svg></span><span class="lbl">FastAPI</span></li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><g fill='none' stroke='currentColor' stroke-width='1.5'><circle cx='6' cy='6' r='2.4'/><circle cx='18' cy='9' r='2.4'/><circle cx='9' cy='18' r='2.4'/><path d='M8.2 6.7l7.6 1.6M7.9 8.1l.9 7.5'/></g></svg></span><span class="lbl">LangGraph</span></li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><g fill='none' stroke='currentColor' stroke-width='1.5'><ellipse cx='12' cy='6' rx='7' ry='2.8'/><path d='M5 6v12c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8V6'/><path d='M5 12c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8'/></g></svg></span><span class="lbl">Postgres</span></li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><g fill='none' stroke='currentColor' stroke-width='1.6' stroke-linecap='round'><path d='M4 14.5c4.5 3 11.5 3 16 0'/><path d='M16.5 13l2.6 1.1-.5 2.7'/></g></svg></span><span class="lbl">AWS</span></li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><g fill='currentColor'><path d='M10.2 4.2l4.6 2.7v5.4l-4.6-2.7z'/><path d='M4.5 7.5l4.6 2.7v5.4l-4.6-2.7z'/><path d='M15.4 10.8l4.6 2.7v5.4l-4.6-2.7z' opacity='.85'/></g></svg></span><span class="lbl">Terraform</span></li></ul>
+  </div>
+</section>
+
+
+<!-- STORY / ARTIST CHAPTER -->
+<section class="section story" id="story">
+  <div class="wrap">
+    
+    <div class="storyhead reveal"><div class="storyhead-text"><p class="mk">The run-up</p><h2>From the stage to the <em>stack</em>.</h2><p class="intro">Before tech, I sang. I trained as a vocalist at Cube Entertainment, competed on national television in Korea, sang the national anthem for President Obama, and emceed for touring K-pop groups across the US. The instinct never left: read the room, hold the tension, land the moment. I just design and ship it now instead of performing it. These days I also coach aspiring idols through their auditions at <a href="https://journeykpop.com" target="_blank" rel="noopener">Journey K-pop</a>.</p></div><div class="bridge"><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 176' fill='none' role='img' aria-label='The engineering stack resolving into a signal'><line x1='40' y1='88.0' x2='920' y2='88.0' stroke='#CE6E2E' stroke-opacity='0.18' stroke-width='1.5'/><rect x='40' y='32.5' width='300' height='15' rx='7.5' fill='#3C4854'/><rect x='40' y='32.5' width='7' height='15' rx='3.5' fill='#CE6E2E' fill-opacity='0.90'/><rect x='40' y='64.5' width='300' height='15' rx='7.5' fill='#3C4854'/><rect x='40' y='64.5' width='7' height='15' rx='3.5' fill='#CE6E2E' fill-opacity='0.74'/><rect x='40' y='96.5' width='300' height='15' rx='7.5' fill='#3C4854'/><rect x='40' y='96.5' width='7' height='15' rx='3.5' fill='#CE6E2E' fill-opacity='0.58'/><rect x='40' y='128.5' width='300' height='15' rx='7.5' fill='#3C4854'/><rect x='40' y='128.5' width='7' height='15' rx='3.5' fill='#CE6E2E' fill-opacity='0.42'/><circle cx='370' cy='88.0' r='5' fill='#CE6E2E'/><path d='M340 40.0 Q 358 40.0 370 88.0' stroke='#CE6E2E' stroke-opacity='0.35' stroke-width='1.5'/><path d='M340 72.0 Q 358 72.0 370 88.0' stroke='#CE6E2E' stroke-opacity='0.35' stroke-width='1.5'/><path d='M340 104.0 Q 358 104.0 370 88.0' stroke='#CE6E2E' stroke-opacity='0.35' stroke-width='1.5'/><path d='M340 136.0 Q 358 136.0 370 88.0' stroke='#CE6E2E' stroke-opacity='0.35' stroke-width='1.5'/><rect x='404.0' y='79.0' width='9' height='18.0' rx='4.5' fill='#CE6E2E' fill-opacity='0.55'/><rect x='425.0' y='68.3' width='9' height='39.3' rx='4.5' fill='#CE6E2E' fill-opacity='0.64'/><rect x='446.0' y='59.9' width='9' height='56.3' rx='4.5' fill='#CE6E2E' fill-opacity='0.71'/><rect x='467.0' y='56.3' width='9' height='63.4' rx='4.5' fill='#CE6E2E' fill-opacity='0.77'/><rect x='488.0' y='59.4' width='9' height='57.2' rx='4.5' fill='#CE6E2E' fill-opacity='0.82'/><rect x='509.0' y='56.0' width='9' height='64.0' rx='4.5' fill='#CE6E2E' fill-opacity='0.86'/><rect x='530.0' y='42.1' width='9' height='91.9' rx='4.5' fill='#CE6E2E' fill-opacity='0.90'/><rect x='551.0' y='32.5' width='9' height='111.0' rx='4.5' fill='#CE6E2E' fill-opacity='0.93'/><rect x='572.0' y='31.3' width='9' height='113.5' rx='4.5' fill='#CE6E2E' fill-opacity='0.96'/><rect x='593.0' y='39.2' width='9' height='97.6' rx='4.5' fill='#CE6E2E' fill-opacity='0.98'/><rect x='614.0' y='53.7' width='9' height='68.5' rx='4.5' fill='#CE6E2E' fill-opacity='0.99'/><rect x='635.0' y='38.9' width='9' height='98.2' rx='4.5' fill='#CE6E2E' fill-opacity='1.00'/><rect x='656.0' y='27.4' width='9' height='121.2' rx='4.5' fill='#CE6E2E' fill-opacity='1.00'/><rect x='677.0' y='25.1' width='9' height='125.9' rx='4.5' fill='#CE6E2E' fill-opacity='0.99'/><rect x='698.0' y='32.6' width='9' height='110.8' rx='4.5' fill='#CE6E2E' fill-opacity='0.98'/><rect x='719.0' y='47.2' width='9' height='81.7' rx='4.5' fill='#CE6E2E' fill-opacity='0.96'/><rect x='740.0' y='52.4' width='9' height='71.3' rx='4.5' fill='#CE6E2E' fill-opacity='0.93'/><rect x='761.0' y='43.1' width='9' height='89.8' rx='4.5' fill='#CE6E2E' fill-opacity='0.90'/><rect x='782.0' y='41.5' width='9' height='93.1' rx='4.5' fill='#CE6E2E' fill-opacity='0.86'/><rect x='803.0' y='47.5' width='9' height='81.1' rx='4.5' fill='#CE6E2E' fill-opacity='0.82'/><rect x='824.0' y='58.2' width='9' height='59.5' rx='4.5' fill='#CE6E2E' fill-opacity='0.77'/><rect x='845.0' y='69.3' width='9' height='37.4' rx='4.5' fill='#CE6E2E' fill-opacity='0.71'/><rect x='866.0' y='71.2' width='9' height='33.6' rx='4.5' fill='#CE6E2E' fill-opacity='0.64'/><rect x='887.0' y='79.0' width='9' height='18.0' rx='4.5' fill='#CE6E2E' fill-opacity='0.55'/></svg></div></div>
+    <div class="photos reveal">
+      <div class="ph wide"><img loading="lazy" decoding="async" sizes="(max-width:900px) 92vw, 1100px" width="1600" height="1067" src="assets/anthem-obama-1600.webp" srcset="assets/anthem-obama-480.webp 480w, assets/anthem-obama-960.webp 960w, assets/anthem-obama-1600.webp 1600w" alt="Singing the national anthem for President Obama"></div>
+      <div class="ph wide"><img loading="lazy" decoding="async" sizes="(max-width:900px) 92vw, 1100px" width="1600" height="1018" src="assets/on-tour-1600.webp" srcset="assets/on-tour-480.webp 480w, assets/on-tour-960.webp 960w, assets/on-tour-1600.webp 1600w" alt="On tour with K-pop groups"></div>
+    </div>
+    <div class="beats reveal">
+      <div class="beat"><b>The Great Birth</b><span>Top 13 on national TV in Korea, then signed as a vocalist to Cube Entertainment.</span></div>
+      <div class="beat"><b>Kollaboration DC</b><span>Won the competition, opened for Dynamic Duo, MC'd for Block B and GOT7.</span></div>
+      <div class="beat"><b>day:on</b><span>Still releasing music. SOMEDAY is out now, built with a pipeline I designed myself.</span></div>
+    </div>
+
+    <p class="capline reveal">So I built the <em>producer</em>.</p>
+    <p class="pcopy reveal">For more than ten years I could hear exactly how my songs should sound and could never get them out of my head and onto a track. Not with producers, not alone in Logic, not with any budget I had. SOMEDAY, my latest EP, is the first record that sounds the way I heard it, and it came out of a multi-agent pipeline I direct end to end. It works because I am deep in both the tech and the music, so I can wire together tools most people keep in separate worlds.</p>
+    <p class="pcopy reveal">It is also evaluation work of a different kind. At work and at Wedding Paige, evals are rubrics, datasets and pass rates. Here the pipeline hands me 350+ takes with eval gates on every pass, and the job is hearing which few are right and saying why, in terms the next pass can act on. A trained ear catches what a score misses, and that judgment is what I bring back to the agent evals.</p>
+    <div class="pipe reveal">
+      <div class="pnode"><span class="pk">Generate</span><b>Suno</b><small>Melodies, stems, and first ideas.</small></div>
+      <div class="pnode"><span class="pk">Direct</span><b>Claude</b><small>Orchestrates the pipeline and the production calls.</small></div>
+      <div class="pnode"><span class="pk">Shape</span><b>EQ + mastering skills</b><small>A real mix and a mastered track.</small></div>
+      <div class="pnode"><span class="pk">Perform</span><b>Logic Pro, via an agent</b><small>Matches vocals and comps the takes.</small></div>
+      <div class="pnode"><span class="pk">Release</span><b>day:on · SOMEDAY</b><small>Exactly as I heard it.</small></div>
+    </div>
+
+    <div class="listenrow reveal">
+      <span class="big">Want to hear it?</span>
+      <button class="listen" id="listenStory">
+        <span class="ic"><svg viewBox="0 0 10 10"><path d="M1 0l8 5-8 5z"/></svg></span>
+        <span class="bars"><i></i><i></i><i></i><i></i></span>
+        Play day:on
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTES -->
+<section class="section">
+  <div class="wrap">
+    <div class="shead reveal"><h2>What people say</h2></div>
+    <figure class="testlead reveal">
+      <blockquote>He truly was committed, as if knowing and sharing my vision as his own, and he pushed it kindly beyond what I could possibly imagine. Dave is beyond superlatives: gifted, dedicated, and profoundly generous in making you feel as if your project is the most important and worthy of publishing.</blockquote>
+      <figcaption><b>Don J. Long</b><span>Writer, Inspiring Futures For All</span></figcaption>
+    </figure>
+    <div class="quotes reveal">
+      <figure class="quote"><blockquote>An exceptional design leader who played a pivotal role in shaping our user experience and visual identity. He combined strategic thinking with hands-on execution and set a new standard for our product. Any team would be lucky to have Dave driving their design vision.</blockquote><figcaption><b>Daniel Wiener</b><span>Co-Founder &amp; CEO, Autobound</span></figcaption></figure>
+      <figure class="quote"><blockquote>An exceptional UX leader and one of the team's strongest contributors. His rare combination of product design and technical skills, urgency, and AI maturity kept the team moving through a demanding year.</blockquote><figcaption><b>Carolina Andreoli</b><span>Executive Director</span></figcaption></figure>
+      <figure class="quote"><blockquote>We hired Dave to run product design and could not have gotten luckier, easily one of the best hires we have ever made. In his first week he redesigned and user-tested our entire Chrome extension: a 93% increase in positive survey scores. I would recommend him to anyone looking for a product designer and thought leader.</blockquote><figcaption><b>Tanner McRae</b><span>Applied AI Engineer, AWS</span></figcaption></figure>
+      <figure class="quote"><blockquote>Dave transforms complex AI interactions into an intuitive, approachable, effortless experience. His work directly helped us attract our first customers. If you want a design leader who simplifies AI and delivers exceptional UX, Dave is the person you want on your team.</blockquote><figcaption><b>Kyle Schuster</b><span>Co-Founder &amp; COO, Autobound</span></figcaption></figure>
+      <figure class="quote"><blockquote>Sharp thought process and real attention to detail. He understands engineering constraints and finds balanced, pragmatic solutions rather than ideal but impractical ones.</blockquote><figcaption><b>Parth Patel</b><span>Engineering Lead</span></figcaption></figure>
+      <figure class="quote"><blockquote>Dave is a professional and a life saver! KASF was able to hold our annual banquet virtually, all due to Dave's innovative and amazing skills in Web SEO, analytics and design.</blockquote><figcaption><b>Sandy Chang</b><span>President, Korean American Scholarship Foundation</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 class="reveal">Building something with AI, or <em>hiring</em> for it?</h2>
+    <p class="reveal">I'm always up for a conversation about AI, design, or what to build next.</p>
+    <div class="cta-row reveal">
+      <a class="btn btn-primary" href="mailto:dave.yoon92@gmail.com">Let's talk <span class="chip" aria-hidden="true">&#8599;</span></a>
+    </div>
+  </div>
+</section>
+<section class="endmark"><div class="wrap"><p class="reveal">Dave Yoon<span>.</span></p></div></section>
+</main>
+
+<footer class="foot">
+  <span>&copy; 2026 Dave Yoon · day:on</span>
+  <span><a href="/about/">About</a> &middot; <a href="https://www.linkedin.com/in/dyoon92/" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="https://open.spotify.com/album/6nTm9OBeTh0E0wLBJftKO7" target="_blank" rel="noopener">Spotify</a> &middot; <a href="resume.pdf" target="_blank" rel="noopener">Resume</a> &middot; <a href="mailto:dave.yoon92@gmail.com">Email</a></span>
+</footer>
+
+<!-- audio player -->
+<div class="player" id="player" aria-live="polite">
+  <img loading="lazy" decoding="async" sizes="(max-width:900px) 92vw, 1100px" width="640" height="640" class="pcover" id="pcover" src="assets/someday-cover-640.webp" srcset="assets/someday-cover-480.webp 480w, assets/someday-cover-640.webp 640w" alt="SOMEDAY cover">
+  <div class="pmeta"><b id="ptitle">Endless Sea</b><span>day:on · SOMEDAY</span></div>
+  <div class="pctrls">
+    <button id="pprev" class="pico" aria-label="Previous track">&#9198;</button>
+    <button id="pbtn" class="pbtn" aria-label="Play or pause"><svg viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z"/></svg></button>
+    <button id="pnext" class="pico" aria-label="Next track">&#9197;</button>
+  </div>
+  <canvas id="pviz" class="pviz" width="300" height="44"></canvas>
+  <button id="pclose" class="pico pclose" aria-label="Close player">&#10005;</button>
+  <audio id="audio"></audio>
+</div>
+
+<script>
+// per-page init: runs on load and again after a soft navigation
+function initPage(){
+  document.querySelectorAll('.reveal').forEach(function(e){e.classList.remove('pre');e.classList.add('in');});
+  document.querySelectorAll('.ed-tabs .t').forEach(function(t){ if(t.__b)return; t.__b=1; t.addEventListener('click',function(){var ed=t.closest('.editor');ed.querySelectorAll('.t').forEach(function(x){x.classList.toggle('on',x===t);});ed.querySelectorAll('.ed-body').forEach(function(b){b.hidden=b.dataset.pane!==t.dataset.pane;});}); });
+  initWave();
+  if(window.__fxImages)window.__fxImages();
+}
+
+// header
+var hdr=document.getElementById('hdr');
+addEventListener('scroll',function(){hdr.classList.toggle('stuck',scrollY>8);},{passive:true});
+
+// ---- audio player: real day:on tracks + reactive spectrum ----
+(function(){
+  var TRACKS=[{t:"Endless Sea",src:"assets/endless-sea.mp3"},{t:"Burn Me Down",src:"assets/burn-me-down.mp3"},{t:"Tired",src:"assets/tired.mp3"}];
+  var audio=document.getElementById('audio'), player=document.getElementById('player');
+  var pbtn=document.getElementById('pbtn'), ptitle=document.getElementById('ptitle');
+  var cv=document.getElementById('pviz'), cx=cv.getContext('2d');
+  var chips=[document.getElementById('listenTop'),document.getElementById('listenStory')];
+  var cur=-1, ctx, analyser, data, raf, built=false;
+  var PLAY='<svg viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z"/></svg>';
+  var PAUSE='<svg viewBox="0 0 12 12"><rect x="2" y="1" width="3" height="10"/><rect x="7" y="1" width="3" height="10"/></svg>';
+  function setup(){ if(built)return; built=true;
+    try{ ctx=new (window.AudioContext||window.webkitAudioContext)();
+      var s=ctx.createMediaElementSource(audio); analyser=ctx.createAnalyser(); analyser.fftSize=128;
+      data=new Uint8Array(analyser.frequencyBinCount); s.connect(analyser); analyser.connect(ctx.destination);
+    }catch(e){} }
+  function draw(){ raf=requestAnimationFrame(draw); if(!analyser)return;
+    analyser.getByteFrequencyData(data); window.__wave=data; var w=cv.width,h=cv.height,n=30,bw=w/n; cx.clearRect(0,0,w,h);
+    for(var i=0;i<n;i++){ var v=data[i*2]/255, bh=Math.max(2,v*h); cx.fillStyle='rgba(206,110,46,'+(0.45+v*0.55)+')'; cx.fillRect(i*bw+1,h-bh,bw-2,bh); } }
+  function load(i){ cur=(i+TRACKS.length)%TRACKS.length; audio.src=TRACKS[cur].src; ptitle.textContent=TRACKS[cur].t; }
+  function play(){ if(ctx&&ctx.state==='suspended')ctx.resume(); audio.play(); }
+  function start(i){ setup(); if(cur!==i)load(i); player.classList.add('show'); play(); if(!raf)draw(); }
+  function toggle(){ if(cur<0){start(0);return;} if(audio.paused)play(); else audio.pause(); }
+  audio.addEventListener('play',function(){ window.__playing=true; player.classList.add('playing'); pbtn.innerHTML=PAUSE; chips.forEach(function(c){if(c)c.classList.add('playing');}); });
+  audio.addEventListener('pause',function(){ window.__playing=false; player.classList.remove('playing'); pbtn.innerHTML=PLAY; chips.forEach(function(c){if(c)c.classList.remove('playing');}); });
+  audio.addEventListener('ended',function(){ start((cur+1)%TRACKS.length); });
+  pbtn.addEventListener('click',toggle);
+  document.getElementById('pnext').addEventListener('click',function(){ start((cur+1)%TRACKS.length); });
+  document.getElementById('pprev').addEventListener('click',function(){ start((cur-1+TRACKS.length)%TRACKS.length); });
+  document.getElementById('pclose').addEventListener('click',function(){ audio.pause(); player.classList.remove('show'); });
+  chips.forEach(function(c){ if(c)c.addEventListener('click',function(){ if(cur<0)start(0); else toggle(); }); });
+})();
+
+// waveform motif into the music chapter: static until a track plays, reactive while it does
+var __waveRaf=0;
+function initWave(){
+  var cv=document.getElementById('storywave'); if(!cv) return;
+  var g=cv.getContext('2d'); var dpr=Math.min(window.devicePixelRatio||1,2);
+  function size(){ cv.width=Math.max(1,cv.offsetWidth*dpr); cv.height=Math.max(1,cv.offsetHeight*dpr); render(); }
+  function bars(amp){
+    var W=cv.width,H=cv.height; g.clearRect(0,0,W,H);
+    var bw=7*dpr, gap=5*dpr, step=bw+gap, n=Math.max(8,Math.floor(W/step)), off=(W-n*step+gap)/2;
+    for(var i=0;i<n;i++){ var v=Math.max(0,Math.min(1,amp(i,n))); var bh=Math.max(2*dpr,v*H*0.9);
+      g.fillStyle='rgba(217,126,66,'+(0.26+v*0.5)+')'; g.fillRect(off+i*step,(H-bh)/2,bw,bh); }
+  }
+  function staticAmp(i,n){ var p=i/n; return 0.10+0.30*Math.pow(Math.sin(p*Math.PI),0.8)*(0.55+0.45*Math.sin(p*20+1.2)); }
+  function render(){
+    if(!cv.isConnected){ cancelAnimationFrame(__waveRaf); __waveRaf=0; return; }
+    var d=window.__wave;
+    if(window.__playing && d){ bars(function(i,n){ return 0.05+(d[Math.floor(i/n*d.length)]/255)*0.95; }); }
+    else { bars(staticAmp); }
+  }
+  function loop(){ __waveRaf=requestAnimationFrame(loop); render(); }
+  window.addEventListener('resize',size);
+  window.__waveOnPlay=function(){ if(!__waveRaf) loop(); };
+  window.__waveOnPause=function(){ if(__waveRaf){cancelAnimationFrame(__waveRaf); __waveRaf=0;} render(); };
+  size(); if(window.__playing) loop();
+}
+(function(){ var a=document.getElementById('audio'); if(!a)return;
+  a.addEventListener('play',function(){ if(window.__waveOnPlay) window.__waveOnPlay(); });
+  a.addEventListener('pause',function(){ if(window.__waveOnPause) window.__waveOnPause(); }); })();
+
+// soft navigation: swap page content in place so the music keeps playing between pages
+(function(){
+  if(!('fetch' in window)||!history.pushState) return;
+  var cache={};
+  function internal(a){
+    if(!a||a.target==='_blank'||a.hasAttribute('download'))return false;
+    var u=new URL(a.href,location.href); if(u.origin!==location.origin)return false;
+    if(!/(\/|\.html)$/.test(u.pathname))return false; return u;
+  }
+  function get(url){ var k=url.pathname; if(cache[k])return Promise.resolve(cache[k]);
+    return fetch(url.pathname).then(function(r){ if(!r.ok)throw 0; return r.text(); }).then(function(t){ cache[k]=t; return t; }); }
+  function swap(html,url,push){
+    var doc=new DOMParser().parseFromString(html,'text/html');
+    var nm=doc.querySelector('main'), nn=doc.querySelector('.nav-links'), nf=doc.querySelector('footer.foot');
+    if(!nm) throw 0;
+    document.querySelector('main').replaceWith(nm);
+    if(nn) document.querySelector('.nav-links').innerHTML=nn.innerHTML;
+    if(nf) document.querySelector('footer.foot').innerHTML=nf.innerHTML;
+    document.title=doc.title;
+    if(push) history.pushState({soft:1},'',url.pathname+url.hash);
+    initPage();
+    var t=url.hash&&document.querySelector(url.hash);
+    if(t) t.scrollIntoView(); else scrollTo(0,0);
+  }
+  document.addEventListener('click',function(e){
+    if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+    var a=e.target.closest('a'); var u=internal(a); if(!u)return;
+    var same=u.pathname===location.pathname;
+    if(same&&u.hash){ return; } // in-page anchor: let the browser handle it
+    e.preventDefault();
+    get(u).then(function(h){ swap(h,u,true); }).catch(function(){ location.href=u.href; });
+  });
+  addEventListener('popstate',function(){ var u=new URL(location.href); get(u).then(function(h){ swap(h,u,false); }).catch(function(){ location.reload(); }); });
+  history.replaceState({soft:1},'',location.href);
+  // warm the cache for the pages linked from here
+  addEventListener('load',function(){ setTimeout(function(){ document.querySelectorAll('a[href^="/"]').forEach(function(a){ var u=internal(a); if(u&&u.pathname!==location.pathname) get(u).catch(function(){}); }); },1200); });
+})();
+
+initPage();
+</script>
+</body>
+</html>
